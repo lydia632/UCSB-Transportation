@@ -242,45 +242,80 @@ The existing transit system and its accessibility to the students of UCSB has fa
 <div>
   
   [1] Santa Barbara Metropolitan Transit District, “UCSB Student Transit Bus Pass Program Fee,” Board of Directors Report, agenda item 8, Jul. 21, 2026. [Online]. Available: https://sbmtd.gov/wp-content/uploads/2026/07/8.-20260715-Staff-Report-UCSB-Student-Transit-Fee-v2-1.pdf
+  
   [2] J. E. Barott and P. Galvin, “The University of California, Santa Barbara as a wild organization: Politics, budgeting, and investment on the margin,” presented at the Annu. Meeting of the American Educational Research Association, San Francisco, CA, USA, Apr. 18–22, 1995. [Online]. Available: https://files.eric.ed.gov/fulltext/ED386085.pdf
+  
   [3] UCSB Economic Forecast Project, “Community,” in 2026 Economic Outlook Report, 2026. Accessed: Nov. 22, 2026. [Online]. Available: https://www.efpbook.com/community
+  
   [4] “UCSBigger,” Santa Barbara Independent, Sep. 2, 2010. Accessed: Nov. 22, 2026. [Online]. Available: https://www.independent.com/2010/09/02/ucsbigger/
+  
   [5] Santa Barbara Metropolitan Transit District, Operating & Capital Budget: Fiscal Year 2026–27, final draft, Jun. 2, 2026. [Online]. Available: https://sbmtd.gov/wp-content/uploads/2026/05/20260602-9.-Attachment-1-Final-Draft-Operating-and-Capital-Budget-FY2026-27.pdf
+  
   [6] Santa Barbara Metropolitan Transit District, “MTD bus service changes, planned reductions start Monday, August 17,” 2026. Accessed: Nov. 22, 2026. [Online]. Available: https://sbmtd.gov/mtd_news/mtd-bus-service-changes-planned-reductions-start-monday-august-17/
+  
   [7] Santa Barbara Metropolitan Transit District, Transit Development Department, Planning Section, “System ridership report: April 2025,” Apr. 2025. Accessed: Nov. 22, 2026. [Online]. Available: https://sbmtd.gov/wp-content/uploads/2025/07/April-2025-Monthly-Ridership-Report.pdf
+  
   [8] University of California, Santa Barbara, Housing, Dining & Auxiliary Enterprises, “Santa Catalina.” Accessed: Nov. 22, 2026. [Online]. Available: https://www.housing.ucsb.edu/housing-options/options-filter/santa-catalina
+  
   [9] A. Bauer, N. Tavidian, J. Qin, L. Li, and G. Ventura, “UCSB transportation survey,” Google Forms, Oct. 22–Nov. 3, 2026, 30 responses. (See Appendix B.)
+  
   [10] S. He, “SBMTD moves busses to increase capacity on Line 28,” Daily Nexus, Nov. 1, 2018. Accessed: Nov. 22, 2026. [Online]. Available: https://dailynexus.com/2018-11-01/sbmtd-moves-busses-to-increase-capacity-on-line-28/
+  
   [11] Santa Barbara Metropolitan Transit District, “Amendment 1 to the 2014 public transit mitigation implementation agreement between UCSB and MTD,” Board of Directors Report, agenda item 8, May 21, 2019. [Online]. Available: https://sbmtd.gov/wp-content/uploads/2019/05/20190521-Board-Packet.pdf
+  
   [12] J. R. Clay and J. L. Valentine, “Impact of transportation supports on students’ academic outcomes: A quasi-experimental study of the U-Pass at Rio Hondo College,” ERIC, ED626841. Accessed: Nov. 22, 2026. [Online]. Available: https://eric.ed.gov/?id=ED626841
+  
   [13] Santa Barbara Metropolitan Transit District, “UCSB North Hall boardings, UCSB student ridership by route, and UCSB corridor ridership by hour, Oct. 12–18, 2026,” unpublished data provided by UCSB Transportation Alternatives Program, Nov. 2026.
+  
   [14] UCSB Transportation Alternatives Program, “UCSB SBMTD ridership summary, Appendix A: Boardings by line and quarter, 2025–26,” unpublished, Oct. 2026.
+  
   [15] Santa Barbara Metropolitan Transit District, “Weekday timetables for Lines 11, 24x, 27, and 28,” effective Aug. 17, 2026. Accessed: Nov. 22, 2026. [Online]. Available: https://sbmtd.gov
+  
   [16] University of California, Santa Barbara, “Scheduling courses within the academic curriculum,” campus policy. Accessed: Nov. 22, 2026. [Online]. Available: https://www.policy.ucsb.edu/files/docs/policies/classroom-scheduling.pdf
+ 
   [17] H. Ding, “Class times and locations at UCSB are shaped by capacity, policy and demand,” Daily Nexus, Feb. 5, 2026. Accessed: Nov. 22, 2026. [Online]. Available: https://dailynexus.com/2026-02-05/class-times-and-locations-at-ucsb-are-shaped-by-capacity-policy-and-demand/
+
   [18] I. Kaparias, C. Rossetti, and V. Trozzi, “Analysing passenger arrival rates and waiting time at bus stops,” presented at the Transp. Res. Board 94th Annu. Meeting, Washington, DC, USA, 2015.
+
   [19] K. A. Small, “The scheduling of consumer activities: Work trips,” Amer. Econ. Rev., vol. 72, no. 3, pp. 467–479, 1982.
+  
   [20] Y.-Y. Tseng and E. T. Verhoef, “Value of time by time of day: A stated-preference study,” Tinbergen Inst., Amsterdam, The Netherlands, Discussion Paper TI 2007-061/3, 2007. [Online]. Available: https://papers.tinbergen.nl/07061.pdf
+  
   [21] A. Ceder, “Bus timetables with even passenger loads as opposed to even headways,” Transp. Res. Rec., no. 1760, pp. 3–9, 2001.
+  
   [22] State University of New York at Oswego, “Centro bus schedule updated for spring 2023,” SUNY Oswego News, 2023. Accessed: Nov. 22, 2026. [Online]. Available: https://oswego.edu/news/announcements/centro-bus-schedule-updated-spring-2023
+  
   [23] “Class times shift to ease transit bulge,” UBC Reports, vol. 46, no. 19, Nov. 30, 2000. Accessed: Nov. 22, 2026. [Online]. Available: https://archive.news.ubc.ca/ubcreports/2000/00nov30/shift.html
+  
   [24] Associated Students of UC Irvine, “Anteater Express.” Accessed: Nov. 22, 2026. [Online]. Available: https://shuttle.uci.edu/
+  
   [25] J. J. Flynn, “General information,” ASUCD Unitrans. Accessed: Nov. 22, 2026. [Online]. Available: https://unitrans.ucdavis.edu/general-information
+ 
   [26] C. E. Kim, “Case study of UC Irvine transportation behavior and analysis,” thesis, Univ. of California, Irvine, CA, USA, 2013. [Online]. Available: ProQuest Dissertations & Theses, Order No. 1541062.
+ 
   [27] UC Irvine News, “Keeping UCI moving,” Apr. 28, 2025. Accessed: Nov. 22, 2026. [Online]. Available: https://news.uci.edu/2025/04/28/keeping-uci-moving
+ 
   [28] Anteater Express, “Our history.” Accessed: Nov. 22, 2026. [Online]. Available: https://shuttle.uci.edu/our-history/
+
   [29] Davispedia, “Unitrans.” Accessed: Nov. 22, 2026. [Online]. Available: https://davispedia.org/wiki/Unitrans
+
   [30] ASUCD Unitrans, “Frequently asked questions (FAQ).” Accessed: Nov. 22, 2026. [Online]. Available: https://unitrans.ucdavis.edu/es/node/701
+
   [31] J. Brown, D. B. Hess, and D. Shoup, “Fare-free public transit at universities: An evaluation,” J. Planning Educ. Res., vol. 23, no. 1, pp. 69–82, 2003, doi: 10.1177/0739456X03255430.
+
   [32] Santa Barbara County Association of Governments, 2026 Transit Needs Assessment, May 2026, Table 6, p. 44. [Online]. Available: https://sbcag.civicweb.net/document/138520/2026%20Transit%20Needs%20Assessment.pdf?handle=19A86DDC8C1B4D0DB2874653C01FAF75
+  
   [33] University of California, Irvine, Office of the University Registrar, “Undergraduate student fees 2026–27,” Aug. 7, 2026. Accessed: Nov. 22, 2026. [Online]. Available: https://www.reg.uci.edu/fees/2026-2027/undergrad_26.html
+  
   [34] Associated Students, University of California, Santa Barbara, “Fee intent form,” Associated Students Elections. Accessed: Nov. 22, 2026. [Online]. Available: https://elections.as.ucsb.edu/fee-intent-form/
+  
   [35] California Department of Transportation, “Low Carbon Transit Operations Program (LCTOP).” Accessed: Nov. 22, 2026. [Online]. Available: https://dot.ca.gov/programs/rail/low-carbon-transit-operations-program-lctop
+  
   [36] Santa Barbara County Association of Governments, “South Coast Transit Capital & Operations Program.” Accessed: Nov. 22, 2026. [Online]. Available: https://www.sbcag.org/project/south-coast-transit-capital-operations-program/
 
 </div>
 
-### Appendix B: Survey Questionnaire
+### Appendix B: Survey Questionnaire {#appendix-b}
 
 We distributed the survey as a Google Form from October 22 to November 3, 2026, and received 30 responses. Questions appear below in the order asked, each followed by its answer choices.
 1. What is your class rank? (1st-year, 2nd-year, 3rd-year, 4th-year, or not a student)
