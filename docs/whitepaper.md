@@ -50,21 +50,33 @@ These transportation deficits create severe structural barriers to personal safe
 
 ## Survey Methods and Results {#survey}
 
-Table 1 summarizes the cost of each measure, based on our own detailed economic analysis.
+### Methods
 
-| Measure | Items | Cost |
-| :---- | :---- | :---- |
-| Measure 1 | City Walls | $1.75 billion |
-| Measure 2 | Munitions | $50 million |
-| Measure 3 | Research | $25 million |
-| Measure 4 | Food Supplies | $34 million |
-| **Total** | | **$1.859 billion** |
+We surveyed UCSB students with a Google Forms questionnaire between October 22 and November 3, 2026. The survey asked about class year, where students live, how often they ride, which problems they face, how long they walk from the bus stop to class, how often transit makes them late, which improvements would help, and the highest quarterly transit fee they would vote for.
 
-<p><strong>Table 1.</strong> Economic analysis.</p>
+### Responders’ demographic
 
-:::warning[How to pay for measures]
-We recognize the cost of these measures is quite large. We therefore suggest a 2.5% wealth tax on Oprah, who lives in nearby Montecito.
-:::
+We received 30 responses: 29 from students, 21 from Isla Vista, 8 from Goleta, and 1 from near the airport. Fourteen respondents ride the bus now or used to; the other 15 never ride. With only 29 students responding, any percentage we report could be off by as much as 18 percentage points in either direction. For example, the 59 percent of respondents who would not vote for a fee increase could reflect a true share anywhere from about 41 to 77 percent of UCSB students. For this reason, we report raw counts, such as "17 of 29," rather than percentages, and we use the results to show which problems stand out, not exactly how common each one is.
+
+Half of the respondents never ride, and 14 of those 15 said they prefer to walk, bike, or drive. Of the 14 who ride or used to ride, 6 had stopped. Goleta residents ride most: 3 of 8 ride three or more days a week, compared with 2 of 21 in Isla Vista.
+
+### Problems riders face
+
+Figure 1. How often 13 current and former riders face each problem, UCSB transportation survey, fall 2026.
+
+Unreliable arrival times were the most common problem (Figure 1): 9 of 13 riders with complete answers face them always or often. Overcrowded buses followed (8 of 13), then long waits (7 of 13) and full buses that riders could not board (5 of 13). Inconvenient stop locations ranked last (4 of 13). Eight of 14 riders usually wait more than 10 minutes for a bus, and 10 of 14 said transit makes them late at least sometimes.
+
+Every rider who answered walks 10 minutes or less from the bus stop to class: 12 of 13 reported 5 to 10 minutes, and 1 reported under 5 minutes. This sets the arrival target in our proposal.
+
+### Improvements students demand
+
+Riders rated new campus shuttle routes and more accurate real-time information as the most helpful improvements (12 of 13 each said very or extremely helpful), followed by more frequent buses (11 of 13). Additional bus stops drew the least support (6 of 13). At least 9 of 14 riders said they would prefer a new campus shuttle.
+
+### Willingness to support
+
+Figure 2. Highest quarterly transit fee respondents would vote for (current fee $18.76), 29 respondents.
+
+Support for a higher fee was weak (Figure 2). Seventeen of 29 respondents would not vote for any increase over the current $18.76 per quarter. Seven would accept $30, 2 would accept $40, 2 would accept $50, and 1 would accept $100. Only 3 of 29 would vote for $45 or more, the amount MTD proposes for the spring 2027 ballot [1]. Even among current riders, 4 of 8 would vote for no increase.
 
 ## Solutions {#solutions}
 
