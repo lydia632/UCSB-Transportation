@@ -191,7 +191,13 @@ It would also allow computer science students to gain practical experience in so
 
 ## Case Studies {#case-studies}
 
-We hope that this information inspires immediate action among Isla Vista residents. We can't wait for the zombies to arrive before we act. Mathematical models of an outbreak suggest that only quick, aggressive action can prevent the collapse of society once zombies appear [2]. Every month of delay makes the walls more expensive and the hordes harder to stop. We urge the district's Board of Directors to adopt the four-step plan before the end of the year.
+### 1. UC Irvine
+
+At UCI, research conducted by Chad Eun Kim [26] evaluated travel patterns across the campus community to optimize alternative transportation systems, specifically examining the interactions between regional transit operators and the student-operated and student-funded campus shuttle service (Anteater Express). Integrating key methodologies and findings from the UCI case study provides a framework for addressing UCSB’s transit deficiencies. 
+
+#### Student run shuttle operations (Anteater Express model)
+Anteater Express handles 1.5M-2M+ annual trips [27], [28]; a UCSB student-run shuttle would relieve crowding on high-demand routes serving Isla Vista and off campus housing. The system acts as a crucial backbone connecting high-density student residential areas directly to academic buildings on campus. By directly incorporating student-led focus groups and feedback loops into daily transit operations, campus systems can rapidly identify emerging commuter bottlenecks, adjust to shifting quarterly class schedules, and build a more responsive, community-driven transit network. This dedicated network alleviates severe regional transit overcrowding, prevents localized student commutes from clogging public transit buses, and pioneers sustainable, fully electric fleet upgrades while maintaining flexible peer-driven operations tailored to academic schedules. 
+
 
 ## Financial Logistics {#financial}
 
