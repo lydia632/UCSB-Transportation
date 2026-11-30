@@ -7,10 +7,10 @@ const config = {
 
   future: {},
 
-  url: 'https://kennyofthesmith.github.io',
-  baseUrl: '/student_template/',
-  organizationName: 'kennyofthesmith',
-  projectName: 'student_template',
+  url: 'https://lydia632.github.io',
+  baseUrl: '/UCSB-Transportation/',
+  organizationName: 'lydia632',
+  projectName: 'UCSB-Transportation',
   trailingSlash: false,
   onBrokenLinks: 'throw',
 
