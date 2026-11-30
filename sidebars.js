@@ -2,7 +2,7 @@
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
-const PAPER = '/paper/zombie';
+const PAPER = '/paper/ucsb-transportation';
 
 /**
  * Manually built so the left rail doubles as the paper's own table of
@@ -17,8 +17,8 @@ const sidebars = {
   tutorialSidebar: [
     {
       type: 'doc',
-      id: 'zombie',
-      label: 'Defending our Home',
+      id: 'ucsb-transportation',
+      label: 'UCSB Transportation White Paper',
       className: 'sidebar-paper-title',
     },
     {
