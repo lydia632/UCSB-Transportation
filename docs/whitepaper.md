@@ -56,30 +56,26 @@ These transportation deficits create severe structural barriers to personal safe
 
 ## Survey Methods and Results {#survey}
 
-### Methods
+#### Methods
 
 We surveyed UCSB students with a Google Forms questionnaire between October 22 and November 3, 2026. The survey asked about class year, where students live, how often they ride, which problems they face, how long they walk from the bus stop to class, how often transit makes them late, which improvements would help, and the highest quarterly transit fee they would vote for.
 
-### Responders’ demographic
-
+#### Responders’ demographic
 We received 30 responses: 29 from students, 21 from Isla Vista, 8 from Goleta, and 1 from near the airport. Fourteen respondents ride the bus now or used to; the other 15 never ride. With only 29 students responding, any percentage we report could be off by as much as 18 percentage points in either direction. For example, the 59 percent of respondents who would not vote for a fee increase could reflect a true share anywhere from about 41 to 77 percent of UCSB students. For this reason, we report raw counts, such as "17 of 29," rather than percentages, and we use the results to show which problems stand out, not exactly how common each one is.
 
 Half of the respondents never ride, and 14 of those 15 said they prefer to walk, bike, or drive. Of the 14 who ride or used to ride, 6 had stopped. Goleta residents ride most: 3 of 8 ride three or more days a week, compared with 2 of 21 in Isla Vista.
 
-### Problems riders face
-
+#### Problems riders face
 Figure 1. How often 13 current and former riders face each problem, UCSB transportation survey, fall 2026.
 
 Unreliable arrival times were the most common problem (Figure 1): 9 of 13 riders with complete answers face them always or often. Overcrowded buses followed (8 of 13), then long waits (7 of 13) and full buses that riders could not board (5 of 13). Inconvenient stop locations ranked last (4 of 13). Eight of 14 riders usually wait more than 10 minutes for a bus, and 10 of 14 said transit makes them late at least sometimes.
 
 Every rider who answered walks 10 minutes or less from the bus stop to class: 12 of 13 reported 5 to 10 minutes, and 1 reported under 5 minutes. This sets the arrival target in our proposal.
 
-### Improvements students demand
-
+#### Improvements students demand
 Riders rated new campus shuttle routes and more accurate real-time information as the most helpful improvements (12 of 13 each said very or extremely helpful), followed by more frequent buses (11 of 13). Additional bus stops drew the least support (6 of 13). At least 9 of 14 riders said they would prefer a new campus shuttle.
 
-### Willingness to support
-
+#### Willingness to support
 Figure 2. Highest quarterly transit fee respondents would vote for (current fee $18.76), 29 respondents.
 
 Support for a higher fee was weak (Figure 2). Seventeen of 29 respondents would not vote for any increase over the current $18.76 per quarter. Seven would accept $30, 2 would accept $40, 2 would accept $50, and 1 would accept $100. Only 3 of 29 would vote for $45 or more, the amount MTD proposes for the spring 2027 ballot [1]. Even among current riders, 4 of 8 would vote for no increase.
@@ -112,7 +108,6 @@ Figure 5. Proposed roadmap: three phases and the condition for moving to the nex
 ### Phase 1: Retime Line 11
 
 #### Aligning Bus Arrivals with UCSB Class Schedules
-
 MTD and any future transit operator should schedule buses that mainly service students to reach North Hall 15 minutes before UCSB's class start times, starting with Line 11. Because the MTD lines run less often than every 15 minutes, students plan their trips around the timetable, so a bus's arrival time, not just its frequency, is important to the quality of the service.
 
 UCSB's class schedules are regular and fixed, starting at :00 or :30 of every hour. MTD Line 11 reaches North Hall from Isla Vista at :02 and :32 every hour, after every class starts [15].  While it is the most used line by UCSB students, carrying 25.3% of total student ridership [14], the schedule is not aligned with class. Our survey suggests all surveyed bus riders walk 10 minutes or less from the bus stop to class [9]. The 28 minute gap is far beyond what is required to walk to class. Students either arrive to class after the class starts, or bear the time waste between transit and destination.
@@ -120,7 +115,6 @@ UCSB's class schedules are regular and fixed, starting at :00 or :30 of every ho
 For example, a student walks to El Colegio and Camino Corto station in the morning, sees nine buses in an hour [15], yet only the 7:49 Line 28 reaches campus in time to walk to an 8:00 class. A bad schedule costs them in arriving too early or too late.
 
 #### Proposed Schedule Adjustment
-
 A good schedule should not be too early nor too late. The scheduled time between arrival should be the average time required to walk to class and a safety margin to cover random delays. Scheduling the bus 15 minutes before class covers a walk of up to 10 minutes plus a 5-minute margin for late buses, which is :15 and :45 of every hour.
 
 #### Importance of the Arrival Time 
@@ -144,11 +138,9 @@ MTD serves the whole Santa Barbara region, so its routes are not designed around
 This system would supplement existing MTD services rather than completely replace them. However, this new campus system would be specifically designed for UCSB students based on multiple factors that could maximize students’ efficiency, such as course schedules, popular destinations, and peak hours. Compared to MTD, a dedicated shuttle system could reduce students’ waiting times, alleviate overcrowding, and improve transportation accessibility across campus and nearby living areas.
 
 #### Pilot Shuttle Program
-
 As an initial step, UCSB could introduce a pilot shuttle program that operates on a limited number of routes during peak commuting hours. It could focus on areas with the highest transportation demand, particularly between Isla Vista and the UCSB campus. This approach can also allow UCSB to evaluate the effectiveness of the campus shuttle system and investigate the ultimate optimal solution, while minimizing initial costs.
 
 #### Route Planning Based on Class Schedules and Students' Demand
-
 According to Daily Nexus [17], the university defines the period between 10 am and 1:50 pm as “prime time,” which most classes are offered during this time, and Wednesday at 11 am is the start time with the most classes. The distribution of undergraduate lecture durations also indicates that:
 1. Over half of undergraduate classes at UCSB are offered in 75-minute lectures, followed by substantial amounts of 50-minute and 110-minute lectures
 2. Interactive Learning Pavilion (ILP) holds 15% of all lectures, which has the largest capacity on campus. Following with ILP, Phelps Hall and the Humanities and Social Sciences Building (HSSB) both holds 9% of lectures
@@ -156,13 +148,11 @@ According to Daily Nexus [17], the university defines the period between 10 am a
 All these findings suggest that UCSB could design a shuttle route with a stop in front of ILP, which serves as one of the busiest academic buildings on campus. ILP is also located near the library, another major building frequently visited by students. More importantly, this location is centrally located on campus so establishing a shuttle stop in this area could provide convenient access to destinations in all directions. To align with the course schedule, shuttle frequency should be increased during peak hours, particularly the start and end time of lectures, to accommodate the large number of commuting students.
 
 #### Performance Evaluation and Future Adjustments
-
 In addition, the program can collect student feedback and monitor shuttle performance such as passenger demand, average waiting times, and frequently used stops. This information could help determine whether the program effectively addresses existing transportation challenges and the university can adjust the shuttle one step at a time to see which solution has the most efficient result. It provides a more practical and cost-effective approach to develop a long-term campus transportation program.
 
 ### Phase 3: Build a Student-Run Shuttle System
 
 #### Campus Shuttle Routes and Connectivity
-
 The Anteater Express system at University of California, Irvine (UCI) and the Unitrans at University of California, Davis (UCD) are both campus transportation systems operated by their respective Associated Students organizations. 
 - UCI - Anteater Express
   - Provides shuttle services connecting residential communities, academic buildings, and other campus facilities such as lecture halls and the recreation center [24]. 
@@ -176,7 +166,6 @@ Furthermore, implementing a dedicated and reliable campus shuttle system could h
 In addition to improving transportation accessibility, adopting a student-run shuttle bus system similar to Unitrans at UC Davis could create employment opportunities for UCSB students. More importantly, a system operated by students themselves could better understand and respond to students’ transportation needs. Because students are familiar with course schedules, class locations, and daily commuting challenges, their involvement can help manage the shuttle system to best fit students’ actual experiences.
 
 #### Real-Time Shuttle Tracking and Information
-
 The proposed campus shuttle system could also provide more accurate and reliable real-time location and arrival information for buses. Although MTD currently offers real-time bus tracking through applications, many students reported experiencing unreliable arrival times, which affects efficiency and leads to waste of time. UCSB could collaborate with student computer science clubs or associations like UCSB ACM to develop student-centered applications similar to GoGaucho and UCSB Platinum.
 
 This application can integrate multiple functions into a single platform:
@@ -198,31 +187,111 @@ At UCI, research conducted by Chad Eun Kim [26] evaluated travel patterns across
 #### Student run shuttle operations (Anteater Express model)
 Anteater Express handles 1.5M-2M+ annual trips [27], [28]; a UCSB student-run shuttle would relieve crowding on high-demand routes serving Isla Vista and off campus housing. The system acts as a crucial backbone connecting high-density student residential areas directly to academic buildings on campus. By directly incorporating student-led focus groups and feedback loops into daily transit operations, campus systems can rapidly identify emerging commuter bottlenecks, adjust to shifting quarterly class schedules, and build a more responsive, community-driven transit network. This dedicated network alleviates severe regional transit overcrowding, prevents localized student commutes from clogging public transit buses, and pioneers sustainable, fully electric fleet upgrades while maintaining flexible peer-driven operations tailored to academic schedules. 
 
+#### Student Employment and Direct Feedback
+Peer-run transit offers flexible student jobs and enhances scheduling efficiency through a first hand understanding of campus commute patterns, while simultaneously fostering strong organizational leadership and professional development.  The direct feedback loop enables management to dynamically adjust routes, optimize timetables, and resolve emerging issues in real time. Administering a campus transit network offers critical organizational leadership and operational problem solving skills, equipping students with valuable professional experience. 
+
+#### Addressing Behavioral Barriers
+Because time, convenience, and routing are major deterrents, early orientation outreach can establish sustainable commuting habits before driving patterns set in. Travel habits become entrenched over time, waiting until regular routines are established makes modal shifts significantly more difficult. Implementing proactive institutional communication and early orientation outreach ensures that incoming students are educated on alternative transit networking, successfully establishing solid commuting behaviors before automobile dependent habits become solidified. 
+
+#### Integrated Real-time Feedback
+Partnering with student developers to build GPS tracking and countdown apps reduces schedule anxiety and wait times at bus stops. By partnering with student computer science organizations and developer chapters to engineer custom GPS-tracking and live schedule-countdown mobile applications, universities can bridge the information gap between riders and transit vehicles. Providing transparent, real-time arrival metrics directly on student mobile devices eliminates the guessing game, reduces perceived wait time, and instills the reliability needed to make alternative transportation an attractive, dependable choice.
+
+### 2. UC Davis
+The Unitrans system at the University of California, Davis (UC Davis) is a relevant example of a successful student-operated transit system. It provides students at UC Davis with accessible transportation to school and around the city, while also providing students with jobs, as almost all positions within the Unitrans system are held by undergraduate students. Unitrans is a partnership between the City of Davis and the Associated Student Body at UC Davis [25]. 
+
+#### Long Term Student Operation is Possible
+Almost all Unitrans positions are held by undergraduate students at UC Davis [29]. They manage the systems operations, hiring, training, and most other essential functions; student-operators are heavily trained and receive a competitive salary for their work. The success of this system illustrates how UCSB adopting a similar system can be beneficial not only for students who rely on public transit, but also for those who are in search for accessible employment at or near UCSB.
+
+#### Capacity Solutions for Crowded Lines
+Unitrans runs secondary “tripper” buses to follow high ridership lines that are often crowded or reach capacity at peak hours [30]. This allows the system to split the heavy loads of passengers between two shuttles, which increases overall capacity and allows for a more efficient riding experience. During UC Davis’ academic year, these “tripper” buses also run express routes at peak ridership hours, like in the afternoon, to streamline student’s accessibility to transportation at essential hours. These tactics can be used as ways to mitigate MTD’s “too full to board” problem that arises on high student ridership lines like Line 28 and 27.
+
+#### City Partnerships
+Unitrans combines student operations and student-fee funding alongside a partnership with the City of Davis. This supports our recommendation that a UCSB shuttle should work alongside MTD, potentially through a funding agreement similar to the existing Line 28 agreement, instead of replacing MTD involvement and services overall.  
+
+
 
 ## Financial Logistics {#financial}
 
-jfklajdsfljadsl;
+One of the main hurdles faced when improving and expanding the existing UCSB transportation system are preexisting financial constraints. The Santa Barbara Metropolitan Transit District (MTD) is projected to generate $30 million in revenue for the 2026-27 fiscal year through its operations. The problems arise when considering that MTD is also projected to accrue $34.9 million in operating expenses [5]. Even despite service reductions, the operations remain over budget and unsustainable. It becomes clear that the implementation of additional services requires alternative sources of funding.
+
+Although the upfront costs of improving public transportation is high, there are economic incentives to doing so for both students and the university. A study analyzing UCLA’s BruinGo transit program found that bus ridership for campus commutes increased by 56% while individual automobile commutes decreased by 20% during its first year of implementation [31]. Investments in public transportation could potentially reduce UCSB’s dependence on expensive parking infrastructure while improving campus accessibility.
+
+The optimization of existing bus schedules would be the most accessible of the solutions in the short term as it wouldn’t place as large of a financial strain on MTD while still providing improved transportation services to students. A simple tweak in schedules would improve the quality of service without having to substantially increase the number of buses or service hours. The harder implementations come with the financing of the shuttles. Establishing a campus shuttle system would require a much larger financial investment along with the associated costs of maintaining it. A 2026 report from Santa Barbara County Association of Governments’s (SBCAG) Transit Needs Assessment notes an operating cost of $218 for 2026-27 fiscal year per revenue hour [32]. Using the estimate provided and applying that to a pilot shuttle program with two buses operating 4 hours per weekday during peak commuting times for 10 weeks would cost $87,200 a quarter, or $261,600 annually. Implementing the shuttle system on a smaller scale would allow for further insight into student needs and its effectiveness before investing too heavily. 
+
+Looking toward other universities and their implementations of shuttles further provides insight into financing a similar system. Campuses such as UC Irvine implement a mandatory fee of about $55 a quarter for their Anteater Express campus shuttle with bus passes being offered as an optional fee [33] while UCSB charges about $18.76 a quarter for their MTD services. While MTD proposes a quarterly increase to $45, it would mainly support the stability of existing services [1].
+
+#### Potential Solutions to Budget Constraints
+One potential solution to financing the shuttle could be through the expansion of the existing partnership between MTD and UCSB. Aside from funds gathered through student fees, UCSB has an existing transit mitigation agreement with MTD that directly funds Line 28 [11]. Such an agreement establishes a precedent for university contributions toward public transportation. Instead of creating an entirely new independent transportation system, UCSB could contract MTD to operate additional shuttle services. This would minimize early costs by utilizing existing infrastructure, resources, and trained workers.
+
+Another potential source of funding is through a separate transportation fee specifically for the campus shuttles [34]. If there are 26,000 students currently enrolled and contributing [3], an additional fee of $6 would generate $156,000 every quarter, which would in theory cover the $87,200 quarterly operating costs for the pilot shuttles. 
+
+UCSB and MTD could also pursue funding through state and federal transportation assistance such as California’s Low Carbon Transit Operations program that provides financial assistance with transportation projects to improve accessibility and lower greenhouse gas emissions [35]. 
+
+A sustainable shuttle system would likely require a combination of multiple different sources of funding rather than a sole reliance on just one [36]. Starting out with a pilot shuttle program would lessen the financial risk and burden while also determining the effectiveness of the service.
+
+
 
 ## Conclusion {#conclusion}
 
-hdjlkafhklsdjhflkjas
+The existing transit system and its accessibility to the students of UCSB has fallen short of providing essential services to reliant students for years. UCSB students make up a significant portion of MTD’s ridership and take over 1.5 million trips a year. UCSB continues to increase enrollment and bring larger amounts of students to Isla Vista, which further worsens the capacity and accessibility issues faced by students and MTD. Without a new transit approach, students will face more crowding, longer waits, and fewer transportation options. A student-informed shuttle, initially tested through a low-cost pilot program, is a feasible way to meet the increasing student demand, while giving students a direct voice in the services that are essential to their everyday lives. UCSB students have shown the demand for an upgraded transit system, and it is time for changes to be made to create a system that is designed around their needs. 
 
 ---
 
 ### Appendix A: References {#references}
 
-The survey was conducted using the ZAS (Zombie Apocalypse Survey), a widely-used national scale devised by Kenneth Smith. The ZAS asks respondents to rate their agreement with a series of statements about zombie survival on a five-point scale, from "strongly disagree" to "strongly agree." We recruited 173 undergraduate students on and around the UCSB campus, and all responses were anonymous.
+[1] Santa Barbara Metropolitan Transit District, “UCSB Student Transit Bus Pass Program Fee,” Board of Directors Report, agenda item 8, Jul. 21, 2026. [Online]. Available: https://sbmtd.gov/wp-content/uploads/2026/07/8.-20260715-Staff-Report-UCSB-Student-Transit-Fee-v2-1.pdf
+[2] J. E. Barott and P. Galvin, “The University of California, Santa Barbara as a wild organization: Politics, budgeting, and investment on the margin,” presented at the Annu. Meeting of the American Educational Research Association, San Francisco, CA, USA, Apr. 18–22, 1995. [Online]. Available: https://files.eric.ed.gov/fulltext/ED386085.pdf
+[3] UCSB Economic Forecast Project, “Community,” in 2026 Economic Outlook Report, 2026. Accessed: Nov. 22, 2026. [Online]. Available: https://www.efpbook.com/community
+[4] “UCSBigger,” Santa Barbara Independent, Sep. 2, 2010. Accessed: Nov. 22, 2026. [Online]. Available: https://www.independent.com/2010/09/02/ucsbigger/
+[5] Santa Barbara Metropolitan Transit District, Operating & Capital Budget: Fiscal Year 2026–27, final draft, Jun. 2, 2026. [Online]. Available: https://sbmtd.gov/wp-content/uploads/2026/05/20260602-9.-Attachment-1-Final-Draft-Operating-and-Capital-Budget-FY2026-27.pdf
+[6] Santa Barbara Metropolitan Transit District, “MTD bus service changes, planned reductions start Monday, August 17,” 2026. Accessed: Nov. 22, 2026. [Online]. Available: https://sbmtd.gov/mtd_news/mtd-bus-service-changes-planned-reductions-start-monday-august-17/
+[7] Santa Barbara Metropolitan Transit District, Transit Development Department, Planning Section, “System ridership report: April 2025,” Apr. 2025. Accessed: Nov. 22, 2026. [Online]. Available: https://sbmtd.gov/wp-content/uploads/2025/07/April-2025-Monthly-Ridership-Report.pdf
+[8] University of California, Santa Barbara, Housing, Dining & Auxiliary Enterprises, “Santa Catalina.” Accessed: Nov. 22, 2026. [Online]. Available: https://www.housing.ucsb.edu/housing-options/options-filter/santa-catalina
+[9] A. Bauer, N. Tavidian, J. Qin, L. Li, and G. Ventura, “UCSB transportation survey,” Google Forms, Oct. 22–Nov. 3, 2026, 30 responses. (See Appendix B.)
+[10] S. He, “SBMTD moves busses to increase capacity on Line 28,” Daily Nexus, Nov. 1, 2018. Accessed: Nov. 22, 2026. [Online]. Available: https://dailynexus.com/2018-11-01/sbmtd-moves-busses-to-increase-capacity-on-line-28/
+[11] Santa Barbara Metropolitan Transit District, “Amendment 1 to the 2014 public transit mitigation implementation agreement between UCSB and MTD,” Board of Directors Report, agenda item 8, May 21, 2019. [Online]. Available: https://sbmtd.gov/wp-content/uploads/2019/05/20190521-Board-Packet.pdf
+[12] J. R. Clay and J. L. Valentine, “Impact of transportation supports on students’ academic outcomes: A quasi-experimental study of the U-Pass at Rio Hondo College,” ERIC, ED626841. Accessed: Nov. 22, 2026. [Online]. Available: https://eric.ed.gov/?id=ED626841
+[13] Santa Barbara Metropolitan Transit District, “UCSB North Hall boardings, UCSB student ridership by route, and UCSB corridor ridership by hour, Oct. 12–18, 2026,” unpublished data provided by UCSB Transportation Alternatives Program, Nov. 2026.
+[14] UCSB Transportation Alternatives Program, “UCSB SBMTD ridership summary, Appendix A: Boardings by line and quarter, 2025–26,” unpublished, Oct. 2026.
+[15] Santa Barbara Metropolitan Transit District, “Weekday timetables for Lines 11, 24x, 27, and 28,” effective Aug. 17, 2026. Accessed: Nov. 22, 2026. [Online]. Available: https://sbmtd.gov
+[16] University of California, Santa Barbara, “Scheduling courses within the academic curriculum,” campus policy. Accessed: Nov. 22, 2026. [Online]. Available: https://www.policy.ucsb.edu/files/docs/policies/classroom-scheduling.pdf
+[17] H. Ding, “Class times and locations at UCSB are shaped by capacity, policy and demand,” Daily Nexus, Feb. 5, 2026. Accessed: Nov. 22, 2026. [Online]. Available: https://dailynexus.com/2026-02-05/class-times-and-locations-at-ucsb-are-shaped-by-capacity-policy-and-demand/
+[18] I. Kaparias, C. Rossetti, and V. Trozzi, “Analysing passenger arrival rates and waiting time at bus stops,” presented at the Transp. Res. Board 94th Annu. Meeting, Washington, DC, USA, 2015.
+[19] K. A. Small, “The scheduling of consumer activities: Work trips,” Amer. Econ. Rev., vol. 72, no. 3, pp. 467–479, 1982.
+[20] Y.-Y. Tseng and E. T. Verhoef, “Value of time by time of day: A stated-preference study,” Tinbergen Inst., Amsterdam, The Netherlands, Discussion Paper TI 2007-061/3, 2007. [Online]. Available: https://papers.tinbergen.nl/07061.pdf
+[21] A. Ceder, “Bus timetables with even passenger loads as opposed to even headways,” Transp. Res. Rec., no. 1760, pp. 3–9, 2001.
+[22] State University of New York at Oswego, “Centro bus schedule updated for spring 2023,” SUNY Oswego News, 2023. Accessed: Nov. 22, 2026. [Online]. Available: https://oswego.edu/news/announcements/centro-bus-schedule-updated-spring-2023
+[23] “Class times shift to ease transit bulge,” UBC Reports, vol. 46, no. 19, Nov. 30, 2000. Accessed: Nov. 22, 2026. [Online]. Available: https://archive.news.ubc.ca/ubcreports/2000/00nov30/shift.html
+[24] Associated Students of UC Irvine, “Anteater Express.” Accessed: Nov. 22, 2026. [Online]. Available: https://shuttle.uci.edu/
+[25] J. J. Flynn, “General information,” ASUCD Unitrans. Accessed: Nov. 22, 2026. [Online]. Available: https://unitrans.ucdavis.edu/general-information
+[26] C. E. Kim, “Case study of UC Irvine transportation behavior and analysis,” thesis, Univ. of California, Irvine, CA, USA, 2013. [Online]. Available: ProQuest Dissertations & Theses, Order No. 1541062.
+[27] UC Irvine News, “Keeping UCI moving,” Apr. 28, 2025. Accessed: Nov. 22, 2026. [Online]. Available: https://news.uci.edu/2025/04/28/keeping-uci-moving
+[28] Anteater Express, “Our history.” Accessed: Nov. 22, 2026. [Online]. Available: https://shuttle.uci.edu/our-history/
+[29] Davispedia, “Unitrans.” Accessed: Nov. 22, 2026. [Online]. Available: https://davispedia.org/wiki/Unitrans
+[30] ASUCD Unitrans, “Frequently asked questions (FAQ).” Accessed: Nov. 22, 2026. [Online]. Available: https://unitrans.ucdavis.edu/es/node/701
+[31] J. Brown, D. B. Hess, and D. Shoup, “Fare-free public transit at universities: An evaluation,” J. Planning Educ. Res., vol. 23, no. 1, pp. 69–82, 2003, doi: 10.1177/0739456X03255430.
+[32] Santa Barbara County Association of Governments, 2026 Transit Needs Assessment, May 2026, Table 6, p. 44. [Online]. Available: https://sbcag.civicweb.net/document/138520/2026%20Transit%20Needs%20Assessment.pdf?handle=19A86DDC8C1B4D0DB2874653C01FAF75
+[33] University of California, Irvine, Office of the University Registrar, “Undergraduate student fees 2026–27,” Aug. 7, 2026. Accessed: Nov. 22, 2026. [Online]. Available: https://www.reg.uci.edu/fees/2026-2027/undergrad_26.html
+[34] Associated Students, University of California, Santa Barbara, “Fee intent form,” Associated Students Elections. Accessed: Nov. 22, 2026. [Online]. Available: https://elections.as.ucsb.edu/fee-intent-form/
+[35] California Department of Transportation, “Low Carbon Transit Operations Program (LCTOP).” Accessed: Nov. 22, 2026. [Online]. Available: https://dot.ca.gov/programs/rail/low-carbon-transit-operations-program-lctop
+[36] Santa Barbara County Association of Governments, “South Coast Transit Capital & Operations Program.” Accessed: Nov. 22, 2026. [Online]. Available: https://www.sbcag.org/project/south-coast-transit-capital-operations-program/
 
 ### Appendix B: Survey Questionnaire {#appendix-b}
 
-<div>
+We distributed the survey as a Google Form from October 22 to November 3, 2026, and received 30 responses. Questions appear below in the order asked, each followed by its answer choices.
+1. What is your class rank? (1st-year, 2nd-year, 3rd-year, 4th-year, or not a student)
+2. Which region do you live in? (Region 1 (Goleta), Region 2 (Goleta, near the airport), or Region 3 (Isla Vista))
+3. How many days per week do you take the bus? (never; used public bus services in the past but no longer do so; 1–2 days; 3–5 days; or more than 5 days per week)
+4. What is the primary reason you do not use public transportation to commute to UCSB? (Select all that apply.) (long waiting times; overcrowded buses; unreliable arrival times; inconvenient bus stop locations; situations such as being unable to board a full bus; I prefer other modes of transportation (e.g., walking, biking, or driving))
+5. How long does it typically take to wait for a bus? (less than 5 minutes, 5–10 minutes, 11–20 minutes, or 21–30 minutes)
+6. How often are you unable to board a bus because it is full? (never, rarely, sometimes, often, or always)
+7. How long does it usually take to walk from the bus station to class? (0–5 minutes, 5–10 minutes, or longer)
+8. How often do transportation difficulties cause you to arrive late to class or other events? (never, rarely, sometimes, often, or always)
+9. How frequently have you experienced the following transportation problems: long waiting times, overcrowded buses, unreliable arrival times, inconvenient bus stop locations, and being unable to board a full bus? (never, rarely, sometimes, often, or always, for each problem)
+10. To what extent do you think these improvements would be helpful: more frequent buses, additional bus stops, new campus shuttle routes, and more accurate real-time information? (not so helpful, somewhat helpful, very helpful, or extremely helpful, for each improvement)
+11. How satisfied are you with the current SBMTD service? (from dissatisfied to satisfied)
+12. Would you prefer a new campus shuttle service at UCSB? (from strongly disagree to strongly agree)
+13. Do you have any suggestions that could improve the UCSB transportation system? (open-ended)
+14. MTD may ask students to vote on raising the quarterly student transit fee to expand bus service, including more frequent trips and more service near Isla Vista. The fee is currently $18.76 per quarter and would apply to every student. What is the highest quarterly fee you would vote for? (I would not vote for any increase, $30, $40, $50, or $100)
 
-[1] D. P. Hughes, S. B. Andersen, N. L. Hywel-Jones, W. Himaman, J. Billen, and J. J. Boomsma, "Behavioral mechanisms and morphological symptoms of zombie ants dying from fungal infection," *BMC Ecol.*, vol. 11, Art. no. 13, May 2011, doi: 10.1186/1472-6785-11-13.
 
-[2] P. Munz, I. Hudea, J. Imad, and R. J. Smith?, "When zombies attack!: Mathematical modelling of an outbreak of zombie infection," in *Infectious Disease Modelling Research Progress*, J. M. Tchuenche and C. Chiyaka, Eds. Hauppauge, NY, USA: Nova Science, 2009, pp. 133–150.
-
-</div>
-
-[^ivcsd]: Isla Vista is an unincorporated community, so it has no city council. The Community Services District's elected Board of Directors is the closest thing it has to one.
-
-[^fungus]: The real *Ophiocordyceps unilateralis* infects carpenter ants. An infected ant leaves its colony, clamps its jaws onto a leaf vein, and dies there, and the fungus then grows out of its head to release spores onto new ants. Fortunately, it is not known to infect humans.
