@@ -104,19 +104,89 @@ Trips toward campus stayed between about 1,200 and 1,700 per hour from 8 a.m. to
 
 ## Solutions {#solutions}
 
-We distributed a survey among 173 college students. What we found was quite disturbing:
+We recommend three phases, each building on the one before (Figure 5). The first improves service at no added operating cost; the second tests a campus shuttle on a small scale; the third expands it into a student-run system.
 
-<iframe
-  title="I would shoot my fellow students in the leg to buy myself time when being chased by zombies."
-  aria-label="Grouped column chart"
-  src="https://datawrapper.dwcdn.net/1495F/"
-  height="476"
-  style={{ width: '100%', border: 'none' }}
-></iframe>
 
-Many respondents were unwilling to slow down a fellow student, even to save their own lives. This kind of loyalty is admirable in ordinary times, but in an outbreak it could doom everyone. A full description of the survey appears in Appendix A.
+Figure 5. Proposed roadmap: three phases and the condition for moving to the next.
 
-We need to grow much more comfortable sacrificing our fellow humans if we are to survive.
+### Phase 1: Retime Line 11
+
+#### Aligning Bus Arrivals with UCSB Class Schedules
+
+MTD and any future transit operator should schedule buses that mainly service students to reach North Hall 15 minutes before UCSB's class start times, starting with Line 11. Because the MTD lines run less often than every 15 minutes, students plan their trips around the timetable, so a bus's arrival time, not just its frequency, is important to the quality of the service.
+
+UCSB's class schedules are regular and fixed, starting at :00 or :30 of every hour. MTD Line 11 reaches North Hall from Isla Vista at :02 and :32 every hour, after every class starts [15].  While it is the most used line by UCSB students, carrying 25.3% of total student ridership [14], the schedule is not aligned with class. Our survey suggests all surveyed bus riders walk 10 minutes or less from the bus stop to class [9]. The 28 minute gap is far beyond what is required to walk to class. Students either arrive to class after the class starts, or bear the time waste between transit and destination.
+
+For example, a student walks to El Colegio and Camino Corto station in the morning, sees nine buses in an hour [15], yet only the 7:49 Line 28 reaches campus in time to walk to an 8:00 class. A bad schedule costs them in arriving too early or too late.
+
+#### Proposed Schedule Adjustment
+
+A good schedule should not be too early nor too late. The scheduled time between arrival should be the average time required to walk to class and a safety margin to cover random delays. Scheduling the bus 15 minutes before class covers a walk of up to 10 minutes plus a 5-minute margin for late buses, which is :15 and :45 of every hour.
+
+#### Importance of the Arrival Time 
+Most student bus trips end at a class with a fixed start time. UCSB's scheduling policy places every standard class start on the hour or the half hour [16], and most classes meet between 10 a.m. and 1:50 p.m. [17]. Our ridership data show that the trip toward campus is the most common bus trip: on Lines 27 and 28, riders boarded in Isla Vista or Goleta 2.6 to 4.5 times as often as at North Hall [13].
+
+How riders use a timetable depends on how often buses run. When buses come every few minutes, riders walk to the stop and wait with no prior planning. When buses run less often, riders check the schedule on their phone and plan their trips around a specific bus. Studies reviewed by Kaparias et al. place this switch at intervals of about 7 to 12 minutes [18]. Every line serving UCSB runs less often than that, with Line 11 every 30 minutes and the others every 17 to 60 minutes [15]. For UCSB riders, the scheduled arrival time decides whether a bus is useful.
+
+A rider who plans around the timetable pays a cost for arriving early and a larger cost for arriving late. Small's model of commuting choices weighs both, with an added penalty for being late at all [19]. A stated-preference study found that arriving up to about 15 minutes early carries little cost, while arriving 15 to 30 minutes early carries a real one [20]. Line 11's current schedule leaves its riders a choice between arriving late and arriving 28 minutes early. Our survey suggests both happen: 10 of 14 riders said transit makes them late at least sometimes, although every rider who answered walks 10 minutes or less from the stop to class [9].
+
+Line 11 runs every 30 minutes, and UCSB's class start times also repeat every 30 minutes. Because the two schedules share the same interval, the gap between a Line 11 arrival and the next class start is the same all day. A single translation of the timetable therefore shifts every arrival into the useful window (Figure 6). The only operational changes are a shorter layover at the Isla Vista end of the line, from 10 minutes to 5, and downtown departures 12 minutes earlier, at :48 and :18 instead of :00 and :30.
+
+
+Figure 6. Scheduled Line 11 arrivals at North Hall on a weekday morning, current and proposed (15 minutes before class), against standard class start times. Source: MTD timetables effective Aug. 17, 2026 [15].
+
+We recommend that Line 11 reach North Hall 15 minutes before class, at :45 and :15, which covers the 10-minute walk every surveyed rider reported plus a 5-minute cushion for late buses [9]. For a 9:00 class, a student on the Isla Vista side now takes the 8:32 bus and arrives 28 minutes early, and a student coming from downtown takes the 8:27 bus and arrives 33 minutes early; with an 8:45 arrival, both arrive 15 minutes early, saving 13 and 18 minutes per trip. These savings go mainly to students in Goleta, near the airport, and downtown, who have no other line, while students near El Colegio Road, who can also take Lines 27 and 28, gain only a minute or two. The approach follows Ceder's argument that buses should come when riders need them [21], and SUNY Oswego and the University of British Columbia have both adjusted bus service or class times to fit each other [22], [23]. Because the benefit depends on buses running on time, Phase 1 checks Line 11's punctuality first; if it is reliable, the target can later move to 10 minutes before class.
+
+### Phase 2: Pilot Campus Shuttle
+
+MTD serves the whole Santa Barbara region, so its routes are not designed around UCSB’s class schedules. In order to address the transportation challenges faced by UCSB students, we propose establishing a new campus shuttle system that provides more frequent, reliable, and accessible transportation between major student residential areas (Isla Vista and Goleta region) and UCSB campus could be a solution. 
+
+This system would supplement existing MTD services rather than completely replace them. However, this new campus system would be specifically designed for UCSB students based on multiple factors that could maximize students’ efficiency, such as course schedules, popular destinations, and peak hours. Compared to MTD, a dedicated shuttle system could reduce students’ waiting times, alleviate overcrowding, and improve transportation accessibility across campus and nearby living areas.
+
+#### Pilot Shuttle Program
+
+As an initial step, UCSB could introduce a pilot shuttle program that operates on a limited number of routes during peak commuting hours. It could focus on areas with the highest transportation demand, particularly between Isla Vista and the UCSB campus. This approach can also allow UCSB to evaluate the effectiveness of the campus shuttle system and investigate the ultimate optimal solution, while minimizing initial costs.
+
+#### Route Planning Based on Class Schedules and Students' Demand
+
+According to Daily Nexus [17], the university defines the period between 10 am and 1:50 pm as “prime time,” which most classes are offered during this time, and Wednesday at 11 am is the start time with the most classes. The distribution of undergraduate lecture durations also indicates that:
+1. Over half of undergraduate classes at UCSB are offered in 75-minute lectures, followed by substantial amounts of 50-minute and 110-minute lectures
+2. Interactive Learning Pavilion (ILP) holds 15% of all lectures, which has the largest capacity on campus. Following with ILP, Phelps Hall and the Humanities and Social Sciences Building (HSSB) both holds 9% of lectures
+
+All these findings suggest that UCSB could design a shuttle route with a stop in front of ILP, which serves as one of the busiest academic buildings on campus. ILP is also located near the library, another major building frequently visited by students. More importantly, this location is centrally located on campus so establishing a shuttle stop in this area could provide convenient access to destinations in all directions. To align with the course schedule, shuttle frequency should be increased during peak hours, particularly the start and end time of lectures, to accommodate the large number of commuting students.
+
+#### Performance Evaluation and Future Adjustments
+
+In addition, the program can collect student feedback and monitor shuttle performance such as passenger demand, average waiting times, and frequently used stops. This information could help determine whether the program effectively addresses existing transportation challenges and the university can adjust the shuttle one step at a time to see which solution has the most efficient result. It provides a more practical and cost-effective approach to develop a long-term campus transportation program.
+
+### Phase 3: Build a Student-Run Shuttle System
+
+#### Campus Shuttle Routes and Connectivity
+
+The Anteater Express system at University of California, Irvine (UCI) and the Unitrans at University of California, Davis (UCD) are both campus transportation systems operated by their respective Associated Students organizations. 
+- UCI - Anteater Express
+  - Provides shuttle services connecting residential communities, academic buildings, and other campus facilities such as lecture halls and the recreation center [24]. 
+- UCD - Unitrans
+  - Provides transportation connecting UCD with surrounding residential areas and the city of Davis [25]
+
+Therefore, UCSB could introduce campus circular shuttle routes connecting student housing to major destinations such as ILP and the library, which are centrally located on campus and are frequently visited by people. These routes should complement existing MTD routes by covering high-demand campus locations not served by current bus routes but needed by students.
+
+Furthermore, implementing a dedicated and reliable campus shuttle system could help reduce the pressure on each bus. Currently, UCSB students rely heavily on MTD buses for daily commuting, particularly during peak hours when large numbers of students commute at a specific period of time. As transportation demand increases significantly, situations like not being able to board the bus due to overcrowding also increase. Additionally, several respondents reported that waiting time could be long. To confront this problem, the shuttle service could design the bus schedule that operate additional buses during peak hours and shorten the intervals between each one of them. By adjusting the number of buses and the arrival time based on students’ commuting patterns, difficulties like long waiting times and overcrowding should all be improved.
+
+In addition to improving transportation accessibility, adopting a student-run shuttle bus system similar to Unitrans at UC Davis could create employment opportunities for UCSB students. More importantly, a system operated by students themselves could better understand and respond to students’ transportation needs. Because students are familiar with course schedules, class locations, and daily commuting challenges, their involvement can help manage the shuttle system to best fit students’ actual experiences.
+
+#### Real-Time Shuttle Tracking and Information
+
+The proposed campus shuttle system could also provide more accurate and reliable real-time location and arrival information for buses. Although MTD currently offers real-time bus tracking through applications, many students reported experiencing unreliable arrival times, which affects efficiency and leads to waste of time. UCSB could collaborate with student computer science clubs or associations like UCSB ACM to develop student-centered applications similar to GoGaucho and UCSB Platinum.
+
+This application can integrate multiple functions into a single platform:
+- Real-time shuttle tracking
+- Estimated arrival times
+- Map information
+- Service updates
+
+It would also allow computer science students to gain practical experience in software development while contributing to the school community. With more reliable transportation information, students could better plan their daily schedule and reduce unnecessary time waste.
+
 
 
 ## Case Studies {#case-studies}
