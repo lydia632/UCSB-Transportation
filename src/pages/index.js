@@ -4,15 +4,15 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import styles from './index.module.css';
 import Admonition from '@theme/Admonition';
- 
-const PAPER_URL = '/paper/zombie';
- 
+
+const PAPER_URL = '/paper/ucsb-transportation';
+
 const takeaways = [
-  'Zombies are real. All the biological evidence points to their existence.',
-  'Our survey indicates that some Isla Vista residents are ill-prepared to face a zombie apocalypse.',
-  'Isla Vista needs to increase the purchase of small munitions and build a perimeter wall to protect our residents.',
+  'Current bus services do not adequately meet the transportation needs of UCSB students.',
+  'Better bus timing aligned with class schedules can improve transportation reliability and reduce waiting times.',
+  'A dedicated campus shuttle system can supplement existing MTD services and improve transportation accessibility for UCSB students.',
 ];
- 
+
 export default function Home() {
   const {siteConfig} = useDocusaurusContext();
   return (
@@ -22,15 +22,18 @@ export default function Home() {
       <main className={styles.page}>
         <Link to={PAPER_URL} className={styles.titleLink}>
           <h1 className={styles.title}>
-            Defending our Home: Preparing Isla Vista for the Incoming Zombie Hordes
+            Better Bus Timing and a Campus Shuttle for UCSB Students
           </h1>
         </Link>
- 
+
         <div className="byline">
-          <span><strong>Kenneth Smith</strong><br/>UC Santa Barbara</span>
-          <span><strong>J. M. Forester</strong><br/>Zombie Biology Institute</span>
-          <span><strong>Jim McHiggleteeth</strong><br/>Zombie Biology Institute</span>
+          <span><strong>Alyssa Bauer</strong><br/>UC Santa Barbara</span>
+          <span><strong>Nyrie Tavidian</strong><br/>UC Santa Barbara</span>
+          <span><strong>Gabe Ventura</strong><br/>UC Santa Barbara</span>
+          <span><strong>Lydia Li</strong><br/>UC Santa Barbara</span>
+          <span><strong>Jian Qin</strong><br/>UC Santa Barbara</span>
         </div><br />
+
         <Admonition type="note" title="Key Takeaways">
           <ul>
             {takeaways.map((point) => (
@@ -38,7 +41,7 @@ export default function Home() {
             ))}
           </ul>
         </Admonition>
- 
+
         <Link to={PAPER_URL} className={styles.readMore}>
           Read the full working paper →
         </Link>
