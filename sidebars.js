@@ -1,17 +1,7 @@
+
 // @ts-check
 
-// This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
-
 const PAPER = '/paper/ucsb-transportation';
-
-/**
- * Manually built so the left rail doubles as the paper's own table of
- * contents (a "default template" left sidebar), instead of a doc-nav
- * sidebar on the left plus a separate on-page TOC on the right.
- *
- * Each link's #anchor must match the {#anchor} at the end of a heading
- * in whitepaper.md. If you rename a heading's anchor, change it here too.
- */
 
 const sidebars = {
   tutorialSidebar: [
@@ -26,26 +16,61 @@ const sidebars = {
       value: '<div class="sidebar-contents-label">Contents</div>',
       defaultStyle: true,
     },
-    {type: 'link', label: '1. Executive Summary', href: `${PAPER}#executive`},
     {
       type: 'link',
-      label: '2. Two Quotes',
-      href: `${PAPER}#twoquotes`,
+      label: '1. Introduction',
+      href: `${PAPER}#introduction`,
     },
-    {type: 'link', label: '3. A Four-Step Plan', href: `${PAPER}#foursteps`},
-    {type: 'link', label: '4. Cost Analysis', href: `${PAPER}#costs`},
-    {type: 'link', label: '5. Survey', href: `${PAPER}#survey`},
-    {type: 'link', label: '6. Call to Action', href: `${PAPER}#calltoaction`},
     {
       type: 'link',
-      label: 'Appendix A',
-      href: `${PAPER}#appendix-a`,
+      label: '2. Background Information and Context',
+      href: `${PAPER}#background`,
+    },
+    {
+      type: 'link',
+      label: '3. Problem Statement',
+      href: `${PAPER}#problem`,
+    },
+    {
+      type: 'link',
+      label: '4. Survey Methods and Results',
+      href: `${PAPER}#survey`,
+    },
+    {
+      type: 'link',
+      label: '5. Ridership Data',
+      href: `${PAPER}#ridership`,
+    },
+    {
+      type: 'link',
+      label: '6. Solutions',
+      href: `${PAPER}#solutions`,
+    },
+    {
+      type: 'link',
+      label: '7. Case Studies',
+      href: `${PAPER}#case-studies`,
+    },
+    {
+      type: 'link',
+      label: '8. Financial Logistics',
+      href: `${PAPER}#financial`,
+    },
+    {
+      type: 'link',
+      label: '9. Conclusion',
+      href: `${PAPER}#conclusion`,
+    },
+    {
+      type: 'link',
+      label: 'Appendix A: References',
+      href: `${PAPER}#references`,
       className: 'sidebar-contents-minor',
     },
     {
       type: 'link',
-      label: 'References',
-      href: `${PAPER}#references`,
+      label: 'Appendix B: Survey Questionnaire',
+      href: `${PAPER}#appendix-b`,
       className: 'sidebar-contents-minor',
     },
   ],
