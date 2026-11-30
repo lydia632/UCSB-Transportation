@@ -1,17 +1,19 @@
 ---
-id: zombie
-title: Zombie White Paper
+id: ucsb-transportation
+title: UCSB Transportation White Paper
 hide_title: true
 hide_table_of_contents: true
-description: "A white paper urging local government to prepare Isla Vista for a zombie outbreak, with a four-step plan, a cost analysis, and student survey results."
+description: "Better Bus Timing and a Campus Shuttle for UCSB Students"
 ---
 
 # Better Bus Timing and a Campus Shuttle for UCSB Students
 
 <div className="byline">
-  <span>**Kenneth Smith**<br/>UC Santa Barbara</span>
-  <span>**J. M. Forester**<br/>Zombie Biology Institute</span>
-  <span>**Jim McHiggleteeth**<br/>Zombie Biology Institute</span>
+  <span>**Alyssa Bauer**<br/>UC Santa Barbara</span>
+  <span>**Nyrie Tavidian**<br/>UC Santa Barbara</span>
+  <span>**Gabe Ventura**<br/>UC Santa Barbara</span>
+  <span>**Lydia Li**<br/>UC Santa Barbara</span>
+  <span>**Jian Qin**<br/>UC Santa Barbara</span>
 </div>
 
 ## 1. Executive Summary {#executive}
