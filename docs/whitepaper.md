@@ -22,6 +22,8 @@ UCSB students frequently ride Santa Barbara Metropolitan Transit District (MTD) 
 
 We propose a plan to improve student transit within those limits, in three phases ordered from easiest to most challenging. First, MTD should retime Line 11 so that it reaches campus 15 minutes before classes start, a change that adds no operating cost but can greatly improve the transit experience. Second, UCSB should pilot a campus shuttle between Isla Vista and campus for one quarter. Third, UCSB can build a student-run shuttle like those at UC Davis and UC Irvine. We support these recommendations by MTD's timetables, official student ridership data, our survey, and transit research. 
 
+
+
 ## Background Information and Context {#background}
 
 A 2026 Board of Directors report from MTD highlights the importance of public transportation for students at the University of California, Santa Barbara. With a partnership dating back to the 1970s [1], the joint collaborative efforts of UCSB and MTD have allowed students to access public transit through a quarterly student fee. Throughout this longstanding partnership, the usage of the MTD bus service along with the population of UCSB students has steadily and significantly increased. During the 1979-1980 academic year, UCSB had approximately 14,266 students enrolled full-time [2], compared to the 26,035 currently enrolled [3]. These figures suggest an 82.5% increase in enrolled students over the past several decades, indicating the evolving needs and conditions of the university [2], [3].
@@ -31,6 +33,8 @@ As the population of UCSB has expanded, the significance and use of public trans
 The university's expanding population and growing dependence on public transportation has placed increased pressure on the MTD service. These concerns are not new and have been acknowledged by MTD. A report from their officials concluded in their findings a 40% increase in bus ridership within the single year of 2010, raising concerns about their ability to accommodate future growth [4]. Despite the growing demand, MTD in recent years has faced financial troubles that make it difficult to sustain the service. Population changes found in a 2020 census caused MTD to lose approximately $3 million in annual federal assistance [5], which makes up 30% of its federal funding [6]. In addition, although students pay quarterly transit fees, these existing charges fail to keep pace with the increasing operating costs [1]. MTD has proposed increasing these student fees as a way to continue maintaining the service.
 
 These financial difficulties have already begun affecting MTD’s transportation services. Reductions in bus services such as the removal of final weekday inbound trips on line 11 have been implemented yet still yield budget shortfalls [6]. With more reductions anticipated in the future and an ever-rising demand, MTD faces the challenge of accommodating students with limited resources. The culmination of a rising student population, growing demand for public transportation, and limited financial resources reveals the importance of adapting the existing transit system for current needs. 
+
+
 
 ## Problem Statement {#problem}
 
@@ -47,6 +51,8 @@ Significant scheduling gaps at peak hours for students creates further issues in
 Lastly, inaccurate real time tracking information or inconsistent digital schedules prevent students from effectively planning their commutes or knowing exactly when the buses will arrive. Since UCSB students use public transit as their primary means of transportation, the most efficient and convenient ways of checking bus schedules and arrival times are navigation apps such as Apple Maps and Google Maps. These apps are often inaccurate and don’t efficiently depict when buses are delayed or running early, leaving students with incorrect information and unable to plan their trips to bus stops effectively. 
 
 These transportation deficits create severe structural barriers to personal safety, academic performance, and overall student well being. When transit systems fail, students experience missed educational opportunities, elevated stress, and additional financial strain from seeking alternative transportation options. Addressing these core problems is essential to ensuring equitable access to reliable and affordable transportation for the entire UCSB community. A study by the Hope Center for College, Community, and Justice explored how access to transportation positively affects academic performance, and found that students at Rio Hondo College who had access to a transit pass (U-Pass) were more likely to remain enrolled in school, complete heavier course loads, and have better academic outcomes [12]. Although the study focused on a school with different circumstances, a different location, and different student demographics, it supports the connection between accessible and affordable transportation and academic success, highlighting how fixing the shortcomings of UCSB’s transit accessibility concerns students' academic performance as well as their well-being and convenience. 
+
+
 
 ## Survey Methods and Results {#survey}
 
@@ -78,6 +84,24 @@ Figure 2. Highest quarterly transit fee respondents would vote for (current fee 
 
 Support for a higher fee was weak (Figure 2). Seventeen of 29 respondents would not vote for any increase over the current $18.76 per quarter. Seven would accept $30, 2 would accept $40, 2 would accept $50, and 1 would accept $100. Only 3 of 29 would vote for $45 or more, the amount MTD proposes for the spring 2027 ballot [1]. Even among current riders, 4 of 8 would vote for no increase.
 
+
+
+## Ridership Data {#ridership}
+
+To see how students use the buses, we analyzed MTD ridership data for the week of October 12-18, 2026, provided by TAP [13]. Students made 47,161 boardings with their ID cards that week. Lines 11, 24x, 27, and 28 carried 92.5 percent of them, and Line 11 alone carried 25.7 percent, close to its 25.3 percent share for all of 2025-26 [14].
+
+
+Figure 3. Weekly boardings on Lines 27 and 28, the two shuttles between campus, Isla Vista, and Goleta, by where riders got on, October 12-18, 2026. North Hall is the only campus stop on either line, so a North Hall boarding is a trip leaving campus.
+
+Lines 27 and 28 show which direction students ride (Figure 3). Both lines start at North Hall, their only stop on campus, and run through Isla Vista to Camino Real Marketplace in Goleta. Anyone who boards at North Hall is leaving campus. Anyone who boards elsewhere is in Isla Vista or Goleta, and on these lines is usually headed to campus. Riders boarded in Isla Vista or Goleta 4.5 times as often as at North Hall on Line 27, and 2.6 times as often on Line 28. Figure 4 shows that this held in every hour from 7 a.m. to 9 p.m. The bus trip students make most is the trip to class.
+
+
+Figure 4. Boardings per hour on Lines 27 and 28 combined, in Isla Vista or Goleta versus at North Hall, October 12-18, 2026.
+
+Trips toward campus stayed between about 1,200 and 1,700 per hour from 8 a.m. to 4 p.m., while departures from North Hall peaked at noon. The trip to class is therefore students' most common use of the bus, and it happens throughout the day, not just in the morning. Because the data are grouped by hour, they cannot show which individual trip a student took, so our timing analysis relies on MTD's published schedules.
+
+
+
 ## Solutions {#solutions}
 
 We distributed a survey among 173 college students. What we found was quite disturbing:
@@ -94,9 +118,6 @@ Many respondents were unwilling to slow down a fellow student, even to save thei
 
 We need to grow much more comfortable sacrificing our fellow humans if we are to survive.
 
-## Ridership Data {#ridership}
-
-fhkajdhfkjahdsfkjlhsd
 
 ## Case Studies {#case-studies}
 
