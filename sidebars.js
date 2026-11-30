@@ -18,47 +18,47 @@ const sidebars = {
     },
     {
       type: 'link',
-      label: '1. Introduction',
+      label: 'Introduction',
       href: `${PAPER}#introduction`,
     },
     {
       type: 'link',
-      label: '2. Background Information and Context',
+      label: 'Background Information and Context',
       href: `${PAPER}#background`,
     },
     {
       type: 'link',
-      label: '3. Problem Statement',
+      label: 'Problem Statement',
       href: `${PAPER}#problem`,
     },
     {
       type: 'link',
-      label: '4. Survey Methods and Results',
+      label: 'Survey Methods and Results',
       href: `${PAPER}#survey`,
     },
     {
       type: 'link',
-      label: '5. Ridership Data',
+      label: 'Ridership Data',
       href: `${PAPER}#ridership`,
     },
     {
       type: 'link',
-      label: '6. Solutions',
+      label: 'Solutions',
       href: `${PAPER}#solutions`,
     },
     {
       type: 'link',
-      label: '7. Case Studies',
+      label: 'Case Studies',
       href: `${PAPER}#case-studies`,
     },
     {
       type: 'link',
-      label: '8. Financial Logistics',
+      label: 'Financial Logistics',
       href: `${PAPER}#financial`,
     },
     {
       type: 'link',
-      label: '9. Conclusion',
+      label: 'Conclusion',
       href: `${PAPER}#conclusion`,
     },
     {
