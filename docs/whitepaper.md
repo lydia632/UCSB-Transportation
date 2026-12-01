@@ -66,7 +66,10 @@ We received 30 responses: 29 from students, 21 from Isla Vista, 8 from Goleta, a
 Half of the respondents never ride, and 14 of those 15 said they prefer to walk, bike, or drive. Of the 14 who ride or used to ride, 6 had stopped. Goleta residents ride most: 3 of 8 ride three or more days a week, compared with 2 of 21 in Isla Vista.
 
 #### Problems riders face
-Figure 1. How often 13 current and former riders face each problem, UCSB transportation survey, fall 2026.
+
+![Transportation survey results](/img/figure-1.png)
+
+<p><strong>Figure 1.</strong> How often 13 current and former riders face each problem, UCSB transportation survey, fall 2026.</p>
 
 Unreliable arrival times were the most common problem (Figure 1): 9 of 13 riders with complete answers face them always or often. Overcrowded buses followed (8 of 13), then long waits (7 of 13) and full buses that riders could not board (5 of 13). Inconvenient stop locations ranked last (4 of 13). Eight of 14 riders usually wait more than 10 minutes for a bus, and 10 of 14 said transit makes them late at least sometimes.
 
