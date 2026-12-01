@@ -3,10 +3,10 @@ id: ucsb-transportation
 title: UCSB Transportation White Paper
 hide_title: true
 hide_table_of_contents: true
-description: "Improved Bus Timing and Campus Shuttle for UCSB Students"
+description: "Improving Bus Schedule and Campus Shuttle for UCSB Students"
 ---
 
-# Improved Bus Timing and Campus Shuttle for UCSB Students
+# Improving Bus Schedule and Campus Shuttle for UCSB Students
 
 <div className="byline">
   <span>**Alyssa Bauer**<br/>UC Santa Barbara</span>
