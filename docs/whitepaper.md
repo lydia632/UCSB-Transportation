@@ -69,7 +69,7 @@ Half of the respondents never ride, and 14 of those 15 said they prefer to walk,
 
 ![Transportation survey results](/img/figure-1.png)
 
-<p><strong>Figure 1.</strong> How often 13 current and former riders face each problem, UCSB transportation survey, fall 2026.</p>
+***Figure 1.*** *How often 13 current and former riders face each problem, UCSB transportation survey, fall 2026.*
 
 Unreliable arrival times were the most common problem (Figure 1): 9 of 13 riders with complete answers face them always or often. Overcrowded buses followed (8 of 13), then long waits (7 of 13) and full buses that riders could not board (5 of 13). Inconvenient stop locations ranked last (4 of 13). Eight of 14 riders usually wait more than 10 minutes for a bus, and 10 of 14 said transit makes them late at least sometimes.
 
@@ -79,7 +79,10 @@ Every rider who answered walks 10 minutes or less from the bus stop to class: 12
 Riders rated new campus shuttle routes and more accurate real-time information as the most helpful improvements (12 of 13 each said very or extremely helpful), followed by more frequent buses (11 of 13). Additional bus stops drew the least support (6 of 13). At least 9 of 14 riders said they would prefer a new campus shuttle.
 
 #### Willingness to support
-Figure 2. Highest quarterly transit fee respondents would vote for (current fee $18.76), 29 respondents.
+
+![Willingness to support higher transit fees](/img/figure-2.png)
+
+***Figure 2.*** *Highest quarterly transit fee respondents would vote for (current fee $18.76), 29 respondents.*
 
 Support for a higher fee was weak (Figure 2). Seventeen of 29 respondents would not vote for any increase over the current $18.76 per quarter. Seven would accept $30, 2 would accept $40, 2 would accept $50, and 1 would accept $100. Only 3 of 29 would vote for $45 or more, the amount MTD proposes for the spring 2027 ballot [1]. Even among current riders, 4 of 8 would vote for no increase.
 
@@ -89,13 +92,15 @@ Support for a higher fee was weak (Figure 2). Seventeen of 29 respondents would 
 
 To see how students use the buses, we analyzed MTD ridership data for the week of October 12-18, 2026, provided by TAP [13]. Students made 47,161 boardings with their ID cards that week. Lines 11, 24x, 27, and 28 carried 92.5 percent of them, and Line 11 alone carried 25.7 percent, close to its 25.3 percent share for all of 2025-26 [14].
 
+![Weekly boardings on Lines 27 and 28](/img/figure-3.png)
 
-Figure 3. Weekly boardings on Lines 27 and 28, the two shuttles between campus, Isla Vista, and Goleta, by where riders got on, October 12-18, 2026. North Hall is the only campus stop on either line, so a North Hall boarding is a trip leaving campus.
+***Figure 3.*** *Weekly boardings on Lines 27 and 28, the two shuttles between campus, Isla Vista, and Goleta, by where riders got on, October 12-18, 2026. North Hall is the only campus stop on either line, so a North Hall boarding is a trip leaving campus.*
 
 Lines 27 and 28 show which direction students ride (Figure 3). Both lines start at North Hall, their only stop on campus, and run through Isla Vista to Camino Real Marketplace in Goleta. Anyone who boards at North Hall is leaving campus. Anyone who boards elsewhere is in Isla Vista or Goleta, and on these lines is usually headed to campus. Riders boarded in Isla Vista or Goleta 4.5 times as often as at North Hall on Line 27, and 2.6 times as often on Line 28. Figure 4 shows that this held in every hour from 7 a.m. to 9 p.m. The bus trip students make most is the trip to class.
 
+![Hourly boardings on Lines 27 and 28](/img/figure-4.png)
 
-Figure 4. Boardings per hour on Lines 27 and 28 combined, in Isla Vista or Goleta versus at North Hall, October 12-18, 2026.
+***Figure 4.*** *Boardings per hour on Lines 27 and 28 combined, in Isla Vista or Goleta versus at North Hall, October 12-18, 2026.*
 
 Trips toward campus stayed between about 1,200 and 1,700 per hour from 8 a.m. to 4 p.m., while departures from North Hall peaked at noon. The trip to class is therefore students' most common use of the bus, and it happens throughout the day, not just in the morning. Because the data are grouped by hour, they cannot show which individual trip a student took, so our timing analysis relies on MTD's published schedules.
 
@@ -105,8 +110,9 @@ Trips toward campus stayed between about 1,200 and 1,700 per hour from 8 a.m. to
 
 We recommend three phases, each building on the one before (Figure 5). The first improves service at no added operating cost; the second tests a campus shuttle on a small scale; the third expands it into a student-run system.
 
+![Three-phase proposed transportation roadmap](/img/figure-5.png)
 
-Figure 5. Proposed roadmap: three phases and the condition for moving to the next.
+***Figure 5.*** *Proposed roadmap: three phases and the condition for moving to the next.*
 
 ### Phase 1: Retime Line 11
 
@@ -129,8 +135,9 @@ A rider who plans around the timetable pays a cost for arriving early and a larg
 
 Line 11 runs every 30 minutes, and UCSB's class start times also repeat every 30 minutes. Because the two schedules share the same interval, the gap between a Line 11 arrival and the next class start is the same all day. A single translation of the timetable therefore shifts every arrival into the useful window (Figure 6). The only operational changes are a shorter layover at the Isla Vista end of the line, from 10 minutes to 5, and downtown departures 12 minutes earlier, at :48 and :18 instead of :00 and :30.
 
+![Current and proposed Line 11 arrival schedules](/img/figure-6.png)
 
-Figure 6. Scheduled Line 11 arrivals at North Hall on a weekday morning, current and proposed (15 minutes before class), against standard class start times. Source: MTD timetables effective Aug. 17, 2026 [15].
+***Figure 6.*** *Scheduled Line 11 arrivals at North Hall on a weekday morning, current and proposed (15 minutes before class), against standard class start times. Source: MTD timetables effective Aug. 17, 2026 [15].*
 
 We recommend that Line 11 reach North Hall 15 minutes before class, at :45 and :15, which covers the 10-minute walk every surveyed rider reported plus a 5-minute cushion for late buses [9]. For a 9:00 class, a student on the Isla Vista side now takes the 8:32 bus and arrives 28 minutes early, and a student coming from downtown takes the 8:27 bus and arrives 33 minutes early; with an 8:45 arrival, both arrive 15 minutes early, saving 13 and 18 minutes per trip. These savings go mainly to students in Goleta, near the airport, and downtown, who have no other line, while students near El Colegio Road, who can also take Lines 27 and 28, gain only a minute or two. The approach follows Ceder's argument that buses should come when riders need them [21], and SUNY Oswego and the University of British Columbia have both adjusted bus service or class times to fit each other [22], [23]. Because the benefit depends on buses running on time, Phase 1 checks Line 11's punctuality first; if it is reliable, the target can later move to 10 minutes before class.
 
