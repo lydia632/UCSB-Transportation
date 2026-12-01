@@ -82,7 +82,7 @@ Riders rated new campus shuttle routes and more accurate real-time information a
 
 ![Willingness to support higher transit fees](/img/figure-2.png)
 
-***Figure 2.*** *Highest quarterly transit fee respondents would vote for (current fee $18.76), 29 respondents.*
+***Figure 2.*** *Students’ willingness to support an increase in the quarterly transit fee.*
 
 Support for a higher fee was weak (Figure 2). Seventeen of 29 respondents would not vote for any increase over the current $18.76 per quarter. Seven would accept $30, 2 would accept $40, 2 would accept $50, and 1 would accept $100. Only 3 of 29 would vote for $45 or more, the amount MTD proposes for the spring 2027 ballot [1]. Even among current riders, 4 of 8 would vote for no increase.
 
