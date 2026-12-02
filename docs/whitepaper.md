@@ -199,11 +199,15 @@ Because time, convenience, and routing are major deterrents, early orientation o
 #### Integrated Real-time Feedback
 Partnering with student developers to build GPS tracking and countdown apps reduces schedule anxiety and wait times at bus stops. By partnering with student computer science organizations and developer chapters to engineer custom GPS-tracking and live schedule-countdown mobile applications, universities can bridge the information gap between riders and transit vehicles. Providing transparent, real-time arrival metrics directly on student mobile devices eliminates the guessing game, reduces perceived wait time, and instills the reliability needed to make alternative transportation an attractive, dependable choice.
 
+![UCI Anteater Express Live Bus Tracking](/img/anteater-tracking.png)
+
 ### 2. UC Davis {#uc-davis}
 The Unitrans system at the University of California, Davis (UC Davis) is a relevant example of a successful student-operated transit system. It provides students at UC Davis with accessible transportation to school and around the city, while also providing students with jobs, as almost all positions within the Unitrans system are held by undergraduate students. Unitrans is a partnership between the City of Davis and the Associated Student Body at UC Davis [25]. 
 
 #### Long Term Student Operation is Possible
 Almost all Unitrans positions are held by undergraduate students at UC Davis [29]. They manage the systems operations, hiring, training, and most other essential functions; student-operators are heavily trained and receive a competitive salary for their work. The success of this system illustrates how UCSB adopting a similar system can be beneficial not only for students who rely on public transit, but also for those who are in search for accessible employment at or near UCSB.
+
+![UC Davis Unitrans Team](/img/unitrans-company.jpg)
 
 #### Capacity Solutions for Crowded Lines
 Unitrans runs secondary “tripper” buses to follow high ridership lines that are often crowded or reach capacity at peak hours [30]. This allows the system to split the heavy loads of passengers between two shuttles, which increases overall capacity and allows for a more efficient riding experience. During UC Davis’ academic year, these “tripper” buses also run express routes at peak ridership hours, like in the afternoon, to streamline student’s accessibility to transportation at essential hours. These tactics can be used as ways to mitigate MTD’s “too full to board” problem that arises on high student ridership lines like Line 28 and 27.
