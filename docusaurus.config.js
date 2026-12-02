@@ -50,7 +50,7 @@ const config = {
         title: '107T White Paper Series',
         logo: {
           alt: 'Series mark',
-          src: 'img/bus-icon.png',
+          src: 'img/bus-icon-white.png',
         },
         items: [
           {
