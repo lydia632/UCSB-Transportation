@@ -1,6 +1,6 @@
 ---
 id: ucsb-transportation
-title: UCSB Transportation White Paper
+title: UCSB Transportation
 hide_title: true
 hide_table_of_contents: true
 description: "Improving Bus Schedule and Campus Shuttle for UCSB Students"
