@@ -173,7 +173,7 @@
   margin-top: 2.75rem;
   background-color: #EDEDED;
   padding-top: 0.25rem;
-  border-top: 2px solid var(--paper-rule);
+  border-top: 5px solid var(--paper-rule);
 }
 
 /* Footnote formatting */
