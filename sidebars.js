@@ -8,7 +8,7 @@ const sidebars = {
     {
       type: 'doc',
       id: 'ucsb-transportation',
-      label: 'UCSB Transportation White Paper',
+      label: 'UCSB Transportation',
       className: 'sidebar-paper-title',
     },
     {
