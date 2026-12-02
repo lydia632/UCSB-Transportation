@@ -171,9 +171,9 @@
 
 .markdown h2 {
   margin-top: 2.75rem;
-  background-color: #FFF9D6;
+  background-color: #EDEDED;
   padding-top: 0.25rem;
-  border-top: 1px solid var(--paper-rule);
+  border-top: 2px solid var(--paper-rule);
 }
 
 /* Footnote formatting */
