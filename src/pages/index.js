@@ -22,7 +22,7 @@ export default function Home() {
       <main className={styles.page}>
         <Link to={PAPER_URL} className={styles.titleLink}>
           <h1 className={styles.title}>
-            Better Bus Timing and a Campus Shuttle for UCSB Students
+            Improving Bus Schedule and Campus Shuttle for UCSB Students
           </h1>
         </Link>
 
