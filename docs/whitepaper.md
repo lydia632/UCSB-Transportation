@@ -17,6 +17,7 @@ description: "Improving Bus Schedule and Campus Shuttle for UCSB Students"
 </div>
 
 ## Introduction {#introduction}
+![Santa Barbara MTD Bus](/img/sbmtd.webp)
 
 UCSB students frequently ride Santa Barbara Metropolitan Transit District (MTD) buses but face several problems. They made a third of MTD's ridership, and most of those trips run closely adjacent to campus. However, current service is not built around students’ schedules. We conducted a survey, out of which unreliable arrival times were the most common complaint, and most riders believe that a new campus shuttle would help.
 
