@@ -187,17 +187,19 @@ It would also allow computer science students to gain practical experience in so
 
 At UCI, research conducted by Chad Eun Kim [26] evaluated travel patterns across the campus community to optimize alternative transportation systems, specifically examining the interactions between regional transit operators and the student-operated and student-funded campus shuttle service (Anteater Express). Integrating key methodologies and findings from the UCI case study provides a framework for addressing UCSB’s transit deficiencies. 
 
-#### Student run shuttle operations (Anteater Express model)
-Anteater Express handles 1.5M-2M+ annual trips [27], [28]; a UCSB student-run shuttle would relieve crowding on high-demand routes serving Isla Vista and off campus housing. The system acts as a crucial backbone connecting high-density student residential areas directly to academic buildings on campus. By directly incorporating student-led focus groups and feedback loops into daily transit operations, campus systems can rapidly identify emerging commuter bottlenecks, adjust to shifting quarterly class schedules, and build a more responsive, community-driven transit network. This dedicated network alleviates severe regional transit overcrowding, prevents localized student commutes from clogging public transit buses, and pioneers sustainable, fully electric fleet upgrades while maintaining flexible peer-driven operations tailored to academic schedules. 
+
+
+#### Student-run shuttle operations (Anteater Express model)
+Anteater Express handles 1.5M-2M+ annual trips [27], [28]. A UCSB student-run shuttle could relieve crowding on high-demand routes serving Isla Vista and off-campus housing by connecting dense student residential areas directly to academic buildings. Student focus groups and feedback loops would help identify bottlenecks quickly and adjust to shifting quarterly schedules. Keeping local commutes off public buses also eases regional overcrowding and supports a transition to a fully electric fleet.
 
 #### Student Employment and Direct Feedback
-Peer-run transit offers flexible student jobs and enhances scheduling efficiency through a first hand understanding of campus commute patterns, while simultaneously fostering strong organizational leadership and professional development.  The direct feedback loop enables management to dynamically adjust routes, optimize timetables, and resolve emerging issues in real time. Administering a campus transit network offers critical organizational leadership and operational problem solving skills, equipping students with valuable professional experience. 
+Peer-run transit provides flexible student jobs and better scheduling, since operators understand campus commute patterns firsthand. Direct feedback lets management adjust routes and timetables and resolve issues in real time, while giving students leadership and problem-solving experience.
 
 #### Addressing Behavioral Barriers
-Because time, convenience, and routing are major deterrents, early orientation outreach can establish sustainable commuting habits before driving patterns set in. Travel habits become entrenched over time, waiting until regular routines are established makes modal shifts significantly more difficult. Implementing proactive institutional communication and early orientation outreach ensures that incoming students are educated on alternative transit networking, successfully establishing solid commuting behaviors before automobile dependent habits become solidified. 
+Time, convenience, and routing are major deterrents, and travel habits become entrenched, early orientation outreach is key. Educating incoming students about transit options before driving routines set in makes lasting mode shifts far more likely.
 
 #### Integrated Real-time Feedback
-Partnering with student developers to build GPS tracking and countdown apps reduces schedule anxiety and wait times at bus stops. By partnering with student computer science organizations and developer chapters to engineer custom GPS-tracking and live schedule-countdown mobile applications, universities can bridge the information gap between riders and transit vehicles. Providing transparent, real-time arrival metrics directly on student mobile devices eliminates the guessing game, reduces perceived wait time, and instills the reliability needed to make alternative transportation an attractive, dependable choice.
+Partnering with student computer science organizations to build GPS-tracking and countdown apps would reduce schedule anxiety and perceived wait times. Transparent, real-time arrival information builds the reliability needed to make transit an attractive, dependable choice.
 
 ![UCI Anteater Express Live Bus Tracking](/img/anteater-tracking.png)
 
