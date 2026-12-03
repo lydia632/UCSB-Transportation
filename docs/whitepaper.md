@@ -187,7 +187,7 @@ It would also allow computer science students to gain practical experience in so
 
 At UCI, research conducted by Chad Eun Kim [26] evaluated travel patterns across the campus community to optimize alternative transportation systems, specifically examining the interactions between regional transit operators and the student-operated and student-funded campus shuttle service (Anteater Express). Integrating key methodologies and findings from the UCI case study provides a framework for addressing UCSB’s transit deficiencies. 
 
-![UCI Anteater Express](/img/anteater.png)
+![UCI Anteater Express](/img/anteater.jpg)
 
 #### Student-run shuttle operations (Anteater Express model)
 Anteater Express handles 1.5M-2M+ annual trips [27], [28]. A UCSB student-run shuttle could relieve crowding on high-demand routes serving Isla Vista and off-campus housing by connecting dense student residential areas directly to academic buildings. Student focus groups and feedback loops would help identify bottlenecks quickly and adjust to shifting quarterly schedules. Keeping local commutes off public buses also eases regional overcrowding and supports a transition to a fully electric fleet.
