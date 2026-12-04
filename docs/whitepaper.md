@@ -43,14 +43,25 @@ Public transportation is a vital aspect of student life at the University of Cal
 
 During the 2024-2025 MTD fiscal year, UCSB students made up 31% of total MTD ridership [7], as they rely on public transportation for their daily commutes. Santa Catalina Hall, UCSB’s largest dormitory [8], houses about 1,475 students 1 mile away from UCSB’s campus. These students depend on MTD routes 28, 11, 24x, and 27 to travel to campus. In April 2025, Line 28 carried 84.6 passengers per hour and the Isla Vista Shuttle 73.6, versus a system average of 32.6 [7]. The MTD routes that directly serve UCSB students have consistently higher ridership averages and students make up a significant portion of MTD’s total ridership, yet the existing system is not adequately designed to support the volume of students that depend upon it [1]. 
 
+![MTD Ridership: Passengers per Hour](/img/mtd-rider.webp)
+***Figure 1.*** *Average passengers per hour on Line 28 and the Isla Vista Shuttle compared with the MTD system average, April 2025 [7].*
+
+#### Unreliable Bus Timing and Long Wait Times
 A prominent issue faced by student riders is unreliable timing and long waiting times for buses [9]. Students often must wait long periods of time to board buses, potentially making them arrive late to class, exams, and extracurricular activities. 
 
+#### Overcrowding and Limited Bus Capacity
 Overcrowding is another serious issue students deal with, as numerous buses reach maximum capacity early on in their routes and leave students behind as full vehicles entirely bypass some stops. In 2017, lines 28, 11, 27, and 24x experienced around 2,300 “too full to board” loads, meaning that those routes reached max capacity before completing their routes and could not let any additional students on. 2,300 out of 3,400 of MTD’s total “too full to board” loads were between lines that primarily serve UCSB students, showing how student demand for public transportation has not been met by the existing systems [10]. 
 
-Significant scheduling gaps at peak hours for students creates further issues in their accessibility to transportation. Line 28 is the only MTD route funded by UCSB [11], and it was added to give students more frequent service between Isla Vista and campus. But, line 28 is also the most crowded route, with the most riders per hour and highest percentage of “too full to board” loads, and the demand by students for this route is not met by its capacity. Since this route is often inaccessible to most students, they rely on other options that are less convenient, provide additional stress and difficulty, and sometimes even require payment. The other MTD lines that pass through UCSB are less frequent and have more limited capacity, which leads to students needing to leave extremely early to make it to campus on time. There are often no available buses at the times students need them most, leading to them resorting to paying for Ubers, and sometimes just skipping class to avoid the difficulty getting to campus.
+#### Scheduling Gaps During Peak Hours
+Significant scheduling gaps at peak hours for students creates further issues in their accessibility to transportation. Line 28 is the only MTD route funded by UCSB [11], and it was added to give students more frequent service between Isla Vista and campus. But, line 28 is also the most crowded route, with the most riders per hour and highest percentage of “too full to board” loads, and the demand by students for this route is not met by its capacity. Since this route is often inaccessible to most students, they rely on other options that are less convenient, provide additional stress and difficulty, and sometimes even require payment. The other MTD lines that pass through UCSB are less frequent and have more limited capacity, which leads to students needing to leave extremely early to make it to campus on time. There are often no available buses at the times students need them most, leading to them resorting to paying for Ubers, and sometimes just skipping class to avoid the difficulty of getting to campus.
 
+![Distribution of MTD Too Full to Board Loads](/img/mtd-routes(1).webp)
+***Figure 2.*** *Distribution of MTD “too full to board” loads in 2017, comparing routes primarily serving UCSB with all other MTD routes [10].*
+
+#### Inaccurate Real-Time Transit Information
 Lastly, inaccurate real time tracking information or inconsistent digital schedules prevent students from effectively planning their commutes or knowing exactly when the buses will arrive. Since UCSB students use public transit as their primary means of transportation, the most efficient and convenient ways of checking bus schedules and arrival times are navigation apps such as Apple Maps and Google Maps. These apps are often inaccurate and don’t efficiently depict when buses are delayed or running early, leaving students with incorrect information and unable to plan their trips to bus stops effectively. 
 
+#### Impacts on Students’ Academic Performance
 These transportation deficits create severe structural barriers to personal safety, academic performance, and overall student well being. When transit systems fail, students experience missed educational opportunities, elevated stress, and additional financial strain from seeking alternative transportation options. Addressing these core problems is essential to ensuring equitable access to reliable and affordable transportation for the entire UCSB community. A study by the Hope Center for College, Community, and Justice explored how access to transportation positively affects academic performance, and found that students at Rio Hondo College who had access to a transit pass (U-Pass) were more likely to remain enrolled in school, complete heavier course loads, and have better academic outcomes [12]. Although the study focused on a school with different circumstances, a different location, and different student demographics, it supports the connection between accessible and affordable transportation and academic success, highlighting how fixing the shortcomings of UCSB’s transit accessibility concerns students' academic performance as well as their well-being and convenience. 
 
 
@@ -67,9 +78,9 @@ Half of the respondents, which is 15 respondents, said that they never rode MTD,
 
 #### Problems riders face {#problems-riders-face}
 ![Transportation survey results](/img/figure-1.png)
-***Figure 1.*** *How often 13 current and former riders face each problem, UCSB transportation survey, fall 2026.*
+***Figure 3.*** *How often 13 current and former riders face each problem, UCSB transportation survey, fall 2026.*
 
-Unreliable arrival times were the most common problem (Figure 1): 9 of 13 riders with complete answers face them always or often. Overcrowded buses followed (8 of 13), then long waits (7 of 13) and full buses that riders could not board (5 of 13). Inconvenient stop locations ranked last (4 of 13). Eight of 14 riders usually wait more than 10 minutes for a bus, and 10 of 14 said transit makes them late at least sometimes.
+Unreliable arrival times were the most common problem (Figure 3): 9 of 13 riders with complete answers face them always or often. Overcrowded buses followed (8 of 13), then long waits (7 of 13) and full buses that riders could not board (5 of 13). Inconvenient stop locations ranked last (4 of 13). Eight of 14 riders usually wait more than 10 minutes for a bus, and 10 of 14 said transit makes them late at least sometimes.
 
 Every rider who answered walks 10 minutes or less from the bus stop to class: 12 of 13 reported 5 to 10 minutes, and 1 reported under 5 minutes. This sets the arrival target in our proposal.
 
@@ -78,9 +89,9 @@ Riders rated new campus shuttle routes and more accurate real-time information a
 
 #### Willingness to support {#willingness-to-support}
 ![Willingness to support higher transit fees](/img/figure-2.png)
-***Figure 2.*** *Students’ willingness to support an increase in the quarterly transit fee.*
+***Figure 4.*** *Students’ willingness to support an increase in the quarterly transit fee.*
 
-Support for a higher fee was weak (Figure 2). Seventeen of 29 respondents would not vote for any increase over the current $18.76 per quarter. Seven would accept $30, 2 would accept $40, 2 would accept $50, and 1 would accept $100. Only 3 of 29 would vote for $45 or more, the amount MTD proposes for the spring 2027 ballot [1]. Even among current riders, 4 of 8 would vote for no increase.
+Support for a higher fee was weak (Figure 4). Seventeen of 29 respondents would not vote for any increase over the current $18.76 per quarter. Seven would accept $30, 2 would accept $40, 2 would accept $50, and 1 would accept $100. Only 3 of 29 would vote for $45 or more, the amount MTD proposes for the spring 2027 ballot [1]. Even among current riders, 4 of 8 would vote for no increase.
 
 
 
@@ -89,13 +100,13 @@ Support for a higher fee was weak (Figure 2). Seventeen of 29 respondents would 
 To see how students use the buses, we analyzed MTD ridership data for the week of October 12-18, 2026, provided by TAP [13]. Students made 47,161 boardings with their ID cards that week. Lines 11, 24x, 27, and 28 carried 92.5 percent of them, and Line 11 alone carried 25.7 percent, close to its 25.3 percent share for all of 2025-26 [14].
 
 ![Weekly boardings on Lines 27 and 28](/img/figure-3.png)
-***Figure 3.*** *Weekly boardings on Lines 27 and 28, the two shuttles between campus, Isla Vista, and Goleta, by where riders got on, October 12-18, 2026. North Hall is the only campus stop on either line, so a North Hall boarding is a trip leaving campus.*
+***Figure 5.*** *Weekly boardings on Lines 27 and 28, the two shuttles between campus, Isla Vista, and Goleta, by where riders got on, October 12-18, 2026. North Hall is the only campus stop on either line, so a North Hall boarding is a trip leaving campus.*
 
-Lines 27 and 28 show which direction students ride (Figure 3). Both lines start at North Hall, their only stop on campus, and run through Isla Vista to Camino Real Marketplace in Goleta. Anyone who boards at North Hall is leaving campus. Anyone who boards elsewhere is in Isla Vista or Goleta, and on these lines is usually headed to campus. Riders boarded in Isla Vista or Goleta 4.5 times as often as at North Hall on Line 27, and 2.6 times as often on Line 28. Figure 4 shows that this held in every hour from 7 a.m. to 9 p.m. The bus trip students make most is the trip to class.
+Lines 27 and 28 show which direction students ride (Figure 5). Both lines start at North Hall, their only stop on campus, and run through Isla Vista to Camino Real Marketplace in Goleta. Anyone who boards at North Hall is leaving campus. Anyone who boards elsewhere is in Isla Vista or Goleta, and on these lines is usually headed to campus. Riders boarded in Isla Vista or Goleta 4.5 times as often as at North Hall on Line 27, and 2.6 times as often on Line 28. Figure 6 shows that this held in every hour from 7 a.m. to 9 p.m. The bus trip students make most is the trip to class.
 
 ![Hourly boardings on Lines 27 and 28](/img/figure-4.png)
 
-***Figure 4.*** *Boardings per hour on Lines 27 and 28 combined, in Isla Vista or Goleta versus at North Hall, October 12-18, 2026.*
+***Figure 6.*** *Boardings per hour on Lines 27 and 28 combined, in Isla Vista or Goleta versus at North Hall, October 12-18, 2026.*
 
 Trips toward campus stayed between about 1,200 and 1,700 per hour from 8 a.m. to 4 p.m., while departures from North Hall peaked at noon. The trip to class is therefore students' most common use of the bus, and it happens throughout the day, not just in the morning. Because the data are grouped by hour, they cannot show which individual trip a student took, so our timing analysis relies on MTD's published schedules.
 
@@ -103,10 +114,10 @@ Trips toward campus stayed between about 1,200 and 1,700 per hour from 8 a.m. to
 
 ## Solutions {#solutions}
 
-We recommend three phases, each building on the one before (Figure 5). The first improves service at no added operating cost; the second tests a campus shuttle on a small scale; the third expands it into a student-run system.
+We recommend three phases, each building on the one before (Figure 7). The first improves service at no added operating cost; the second tests a campus shuttle on a small scale; the third expands it into a student-run system.
 
 ![Three-phase proposed transportation roadmap](/img/figure-5.png)
-***Figure 5.*** *Proposed roadmap: three phases and the condition for moving to the next.*
+***Figure 7.*** *Proposed roadmap: three phases and the condition for moving to the next.*
 
 ### Phase 1: Retime Line 11 {#phase-1}
 
@@ -127,10 +138,10 @@ How riders use a timetable depends on how often buses run. When buses come every
 
 A rider who plans around the timetable pays a cost for arriving early and a larger cost for arriving late. Small's model of commuting choices weighs both, with an added penalty for being late at all [19]. A stated-preference study found that arriving up to about 15 minutes early carries little cost, while arriving 15 to 30 minutes early carries a real one [20]. Line 11's current schedule leaves its riders a choice between arriving late and arriving 28 minutes early. Our survey suggests both happen: 10 of 14 riders said transit makes them late at least sometimes, although every rider who answered walks 10 minutes or less from the stop to class [9].
 
-Line 11 runs every 30 minutes, and UCSB's class start times also repeat every 30 minutes. Because the two schedules share the same interval, the gap between a Line 11 arrival and the next class start is the same all day. A single translation of the timetable therefore shifts every arrival into the useful window (Figure 6). The only operational changes are a shorter layover at the Isla Vista end of the line, from 10 minutes to 5, and downtown departures 12 minutes earlier, at :48 and :18 instead of :00 and :30.
+Line 11 runs every 30 minutes, and UCSB's class start times also repeat every 30 minutes. Because the two schedules share the same interval, the gap between a Line 11 arrival and the next class start is the same all day. A single translation of the timetable therefore shifts every arrival into the useful window (Figure 8). The only operational changes are a shorter layover at the Isla Vista end of the line, from 10 minutes to 5, and downtown departures 12 minutes earlier, at :48 and :18 instead of :00 and :30.
 
 ![Current and proposed Line 11 arrival schedules](/img/figure-6.png)
-***Figure 6.*** *Scheduled Line 11 arrivals at North Hall on a weekday morning, current and proposed (15 minutes before class), against standard class start times. Source: MTD timetables effective Aug. 17, 2026 [15].*
+***Figure 8.*** *Scheduled Line 11 arrivals at North Hall on a weekday morning, current and proposed (15 minutes before class), against standard class start times. Source: MTD timetables effective Aug. 17, 2026 [15].*
 
 We recommend that Line 11 reach North Hall 15 minutes before class, at :45 and :15, which covers the 10-minute walk every surveyed rider reported plus a 5-minute cushion for late buses [9]. For a 9:00 class, a student on the Isla Vista side now takes the 8:32 bus and arrives 28 minutes early, and a student coming from downtown takes the 8:27 bus and arrives 33 minutes early; with an 8:45 arrival, both arrive 15 minutes early, saving 13 and 18 minutes per trip. These savings go mainly to students in Goleta, near the airport, and downtown, who have no other line, while students near El Colegio Road, who can also take Lines 27 and 28, gain only a minute or two. The approach follows Ceder's argument that buses should come when riders need them [21], and SUNY Oswego and the University of British Columbia have both adjusted bus service or class times to fit each other [22], [23]. Because the benefit depends on buses running on time, Phase 1 checks Line 11's punctuality first; if it is reliable, the target can later move to 10 minutes before class.
 
@@ -188,6 +199,7 @@ It would also allow computer science students to gain practical experience in so
 At UCI, research conducted by Chad Eun Kim [26] evaluated travel patterns across the campus community to optimize alternative transportation systems, specifically examining the interactions between regional transit operators and the student-operated and student-funded campus shuttle service (Anteater Express). Integrating key methodologies and findings from the UCI case study provides a framework for addressing UCSB’s transit deficiencies. 
 
 ![UCI Anteater Express](/img/anteater.jpg)
+***Figure 9.*** *UC Irvine’s Anteater Express campus shuttle service.*
 
 #### Student-run shuttle operations (Anteater Express model)
 Anteater Express handles 1.5M-2M+ annual trips [27], [28]. A UCSB student-run shuttle could relieve crowding on high-demand routes serving Isla Vista and off-campus housing by connecting dense student residential areas directly to academic buildings. Student focus groups and feedback loops would help identify bottlenecks quickly and adjust to shifting quarterly schedules. Keeping local commutes off public buses also eases regional overcrowding and supports a transition to a fully electric fleet.
@@ -202,6 +214,7 @@ Time, convenience, and routing are major deterrents, and travel habits become en
 Partnering with student computer science organizations to build GPS-tracking and countdown apps would reduce schedule anxiety and perceived wait times. Transparent, real-time arrival information builds the reliability needed to make transit an attractive, dependable choice.
 
 ![UCI Anteater Express Live Bus Tracking](/img/anteater-tracking.png)
+***Figure 10.*** *UCI Anteater Express live bus tracking system displaying shuttle routes and real-time vehicle locations.*
 
 ### 2. UC Davis {#uc-davis}
 The Unitrans system at the University of California, Davis (UC Davis) is a relevant example of a successful student-operated transit system. It provides students at UC Davis with accessible transportation to school and around the city, while also providing students with jobs, as almost all positions within the Unitrans system are held by undergraduate students. Unitrans is a partnership between the City of Davis and the Associated Student Body at UC Davis [25]. 
@@ -210,6 +223,7 @@ The Unitrans system at the University of California, Davis (UC Davis) is a relev
 Almost all Unitrans positions are held by undergraduate students at UC Davis [29]. They manage the systems operations, hiring, training, and most other essential functions; student-operators are heavily trained and receive a competitive salary for their work. The success of this system illustrates how UCSB adopting a similar system can be beneficial not only for students who rely on public transit, but also for those who are in search for accessible employment at or near UCSB.
 
 ![UC Davis Unitrans Team](/img/unitrans-company.jpg)
+***Figure 11.*** *UC Davis Unitrans team with its iconic red double-decker buses.*
 
 #### Capacity Solutions for Crowded Lines
 Unitrans runs secondary “tripper” buses to follow high ridership lines that are often crowded or reach capacity at peak hours [30]. This allows the system to split the heavy loads of passengers between two shuttles, which increases overall capacity and allows for a more efficient riding experience. During UC Davis’ academic year, these “tripper” buses also run express routes at peak ridership hours, like in the afternoon, to streamline students’ access to transportation at essential hours. These tactics can be used as ways to mitigate MTD’s “too full to board” problem that arises on high student ridership lines like Line 28 and 27.
