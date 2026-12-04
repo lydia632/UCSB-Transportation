@@ -44,7 +44,7 @@ Public transportation is a vital aspect of student life at the University of Cal
 
 During the 2024-2025 MTD fiscal year, UCSB students made up 31% of total MTD ridership [7], as they rely on public transportation for their daily commutes. Santa Catalina Hall, UCSB’s largest dormitory [8], houses about 1,475 students 1 mile away from UCSB’s campus. These students depend on MTD routes 28, 11, 24x, and 27 to travel to campus. In April 2025, Line 28 carried 84.6 passengers per hour and the Isla Vista Shuttle 73.6, versus a system average of 32.6 [7]. The MTD routes that directly serve UCSB students have consistently higher ridership averages and students make up a significant portion of MTD’s total ridership, yet the existing system is not adequately designed to support the volume of students that depend upon it [1]. 
 
-![MTD Ridership: Passengers per Hour](/img/mtd-rider.webp)
+![MTD Ridership: Passengers per Hour](/img/mtd-rider.png)
 ***Figure 1.*** *Average passengers per hour on Line 28 and the Isla Vista Shuttle compared with the MTD system average, April 2025 [7].*
 
 #### Unreliable Bus Timing and Long Wait Times
@@ -56,7 +56,7 @@ Overcrowding is another serious issue students deal with, as numerous buses reac
 #### Scheduling Gaps During Peak Hours
 Significant scheduling gaps at peak hours for students creates further issues in their accessibility to transportation. Line 28 is the only MTD route funded by UCSB [11], and it was added to give students more frequent service between Isla Vista and campus. But, line 28 is also the most crowded route, with the most riders per hour and highest percentage of “too full to board” loads, and the demand by students for this route is not met by its capacity. Since this route is often inaccessible to most students, they rely on other options that are less convenient, provide additional stress and difficulty, and sometimes even require payment. The other MTD lines that pass through UCSB are less frequent and have more limited capacity, which leads to students needing to leave extremely early to make it to campus on time. There are often no available buses at the times students need them most, leading to them resorting to paying for Ubers, and sometimes just skipping class to avoid the difficulty of getting to campus.
 
-![Distribution of MTD Too Full to Board Loads](/img/mtd-routes(1).webp)
+![Distribution of MTD Too Full to Board Loads](/img/mtd-routes.png)
 ***Figure 2.*** *Distribution of MTD “too full to board” loads in 2017, comparing routes primarily serving UCSB with all other MTD routes [10].*
 
 #### Inaccurate Real-Time Transit Information
