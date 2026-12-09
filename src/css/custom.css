@@ -167,6 +167,15 @@
   max-width: 100%;
 }
 
+.markdown .references {
+  list-style: none;
+  padding-left: 0;
+}
+
+.markdown .references li {
+  margin-bottom: var(--ifm-paragraph-margin-bottom);
+}
+
 /* Section heading formatting */
 
 .markdown h2 {
