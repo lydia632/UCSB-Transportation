@@ -59,11 +59,6 @@ const config = {
             position: 'left',
             label: 'Table of Contents',
           },
-          {
-            href: 'https://github.com/facebook/docusaurus',
-            label: 'GitHub',
-            position: 'right',
-          },
         ],
       },
       tableOfContents: {
